@@ -1,0 +1,42 @@
+{
+  "name": "nuveni-technologies",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nuveni Technologies website — software engineering, AI and automation, and security and support.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "node scripts/build-work-images.mjs --check && node scripts/build-app-icons.mjs --check && node scripts/check-banned-words.mjs && next build && node scripts/check-public-output.mjs && node scripts/check-privacy-interlock.mjs",
+    "start": "next start",
+    "lint": "next lint",
+    "check-types": "tsc --noEmit --pretty",
+    "pix:build": "node scripts/build-pix-kb.mjs",
+    "pix:check": "node scripts/check-pix-kb.mjs",
+    "pix:test": "node scripts/test-pix.cjs",
+    "check:headings": "node scripts/check-headings.mjs",
+    "check:words": "node scripts/check-banned-words.mjs",
+    "check:pix-sources": "node scripts/check-pix-kb-sources.mjs",
+    "check:public": "node scripts/check-public-output.mjs",
+    "check:privacy": "node scripts/check-privacy-interlock.mjs",
+    "images:build": "node scripts/build-work-images.mjs",
+    "images:check": "node scripts/build-work-images.mjs --check",
+    "icons:build": "node scripts/build-app-icons.mjs",
+    "icons:check": "node scripts/build-app-icons.mjs --check"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.1",
+    "@vercel/analytics": "2.0.1",
+    "next": "15.5.24",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "three": "^0.186.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.7",
+    "@types/react": "19.0.7",
+    "@types/react-dom": "19.0.3",
+    "@types/three": "^0.186.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^15.5.24",
+    "typescript": "5.7.3"
+  }
+}

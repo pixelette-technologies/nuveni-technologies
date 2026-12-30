@@ -1,0 +1,16 @@
+# Security contact for this Nuveni Technologies site
+#
+# RFC 9116. Served from /.well-known/security.txt.
+#
+# Domain, inbox, and canonical URL stay placeholders until they are confirmed.
+
+Contact: mailto:hello@[domain]
+Expires: 2027-12-29T00:00:00.000Z
+Preferred-Languages: en
+Canonical: http://localhost:3001/.well-known/security.txt
+
+# Policy note, not a bug bounty.
+#
+# There is no paid programme and this file does not imply one. Security reports
+# go to the contact address above. Privacy handling is described at
+# http://localhost:3001/privacy.

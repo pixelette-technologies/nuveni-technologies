@@ -1,0 +1,165 @@
+.page {
+  background: #fff;
+}
+
+.hero {
+  padding: 72px 0 48px;
+}
+
+.hero :global(.h1) {
+  margin-top: 18px;
+  max-width: 16ch;
+}
+
+.hero :global(.lead) {
+  margin-top: 20px;
+  max-width: 38ch;
+}
+
+.actions {
+  align-items: center;
+  flex-wrap: nowrap;
+  margin-top: 28px;
+}
+
+.jump {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--brand);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.jump:hover {
+  color: var(--brand-hover);
+}
+
+/* The film's artwork runs off the frame. Fade the edges into the hero tint. */
+.film :global(.hv-video__el) {
+  -webkit-mask-image:
+    linear-gradient(to bottom, transparent, #000 16%, #000 84%, transparent),
+    linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to bottom, transparent, #000 16%, #000 84%, transparent),
+    linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+  mask-composite: intersect;
+}
+
+.section {
+  padding: 56px 0 8px;
+}
+
+.workSection {
+  padding-bottom: 72px;
+  scroll-margin-top: calc(var(--header-h) + 12px);
+}
+
+.columns,
+.work {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.columns {
+  gap: 0;
+}
+
+.columns li {
+  padding: 0 28px;
+}
+
+.columns li:first-child {
+  padding-left: 0;
+}
+
+.columns li:last-child {
+  padding-right: 0;
+}
+
+.columns li + li {
+  border-left: 1px solid var(--line);
+}
+
+.columns h3 {
+  margin: 0;
+}
+
+.columns p {
+  margin: 12px 0 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--body);
+}
+
+.work {
+  gap: 28px 32px;
+}
+
+.work a {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.work a:hover .caption,
+.work a:focus-visible .caption {
+  color: var(--brand);
+}
+
+.caption {
+  display: block;
+  margin-top: 14px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.close {
+  background: var(--brand-tint);
+}
+
+.closeInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px 40px;
+  padding: 48px 0;
+}
+
+.close :global(.h2) {
+  margin: 0;
+  max-width: 16ch;
+}
+
+@media (max-width: 900px) {
+  .columns,
+  .work {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .columns li {
+    padding: 22px 0;
+  }
+
+  .columns li + li {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .closeInner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .hero :global(.h1) {
+    max-width: 18ch;
+  }
+}

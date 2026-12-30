@@ -1,0 +1,342 @@
+/* Scroll reveal, and the hover treatment that goes with it.
+   See ScrollReveal.tsx for why this is not the AOS package. */
+
+/* ---- reveal ------------------------------------------------------------- */
+
+/* NOTHING IS HIDDEN BY THIS STYLESHEET ALONE. `reveal-ready` is added by
+   JavaScript only once it has confirmed it can also reveal again, so a page
+   with no JavaScript, a failed script or reduced motion is simply the plain,
+   visible page. That is the opposite of how the usual library does it, and it
+   is the whole reason this is hand-rolled. */
+/* FADE UP, to the AOS reference the founder gave.
+   AOS's `fade-up` starts the element BELOW its resting place and floats it up
+   while fading in - `translate3d(0, 100px, 0)` in the library. The previous 16px
+   here was a nudge rather than a fade-up and did not read as the reference.
+   40px travels visibly without the element starting so far down that a visitor
+   scrolling briskly sees it arrive late.
+   The duration is a variable so it can be tuned in one place rather than in
+   four declarations, which is what `data-aos-duration` buys on the library. */
+.reveal-ready [data-reveal] {
+  --reveal-duration: 0.42s;
+  opacity: 0;
+  transform: translate3d(0, 40px, 0);
+  transition:
+    opacity var(--reveal-duration) cubic-bezier(0.22, 0.61, 0.36, 1),
+    transform var(--reveal-duration) cubic-bezier(0.22, 0.61, 0.36, 1);
+  /* Hint the compositor for the two properties that actually move. Omitting
+     `will-change` here is fine too, but these elements are known in advance and
+     the promotion is dropped again as soon as the element settles. */
+  will-change: opacity, transform;
+}
+
+.reveal-ready [data-reveal].is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: auto;
+}
+
+/* Already on screen at load: be there, do not perform. A first screen that
+   fades in reads as a slow site. */
+.reveal-ready [data-reveal].is-instant {
+  transition: none;
+}
+
+/* A gentle stagger for siblings, so a row of cards arrives as a row rather than
+   as one block. Capped at six: beyond that the last card waits long enough to
+   feel broken rather than choreographed. */
+.reveal-ready [data-reveal-delay='1'] { transition-delay: 0.04s; }
+.reveal-ready [data-reveal-delay='2'] { transition-delay: 0.08s; }
+.reveal-ready [data-reveal-delay='3'] { transition-delay: 0.12s; }
+.reveal-ready [data-reveal-delay='4'] { transition-delay: 0.16s; }
+.reveal-ready [data-reveal-delay='5'] { transition-delay: 0.20s; }
+
+/* Belt and braces. The component already refuses to add `reveal-ready` under
+   reduced motion, but if it ever did, this makes the effect inert rather than
+   leaving content hidden behind a transition that will not run. */
+@media (prefers-reduced-motion: reduce) {
+  .reveal-ready [data-reveal],
+  .reveal-ready [data-reveal].is-revealed {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    will-change: auto;
+  }
+}
+
+/* ---- hover -------------------------------------------------------------- */
+
+/* A single shared treatment, because four card types drifting apart is how a
+   site starts looking assembled rather than designed. `.work-card` already had
+   hover rules but NO transition, so it snapped; `.ins-card` and `.arc-item` had
+   neither. */
+/* THE CLASS IS DOUBLED DELIBERATELY, to raise specificity from (0,1,0) to
+   (0,2,0). This stylesheet is pulled in by an @import at the TOP of globals.css,
+   so its rules sit BEFORE everything in that file and lose every tie on source
+   order. Measured consequence: `.service-card` kept its own
+   `transition: border-color .15s, transform .15s`, so the hover shadow below
+   applied but had nothing to carry it and SNAPPED - the exact fault this block
+   exists to remove, reintroduced by cascade position rather than by the rule
+   being wrong. `.work-card` was unaffected only because it had no competing
+   transition to lose to. */
+/* `.work-card` IS DELIBERATELY ABSENT FROM THESE LISTS.
+   It already has its own hover, on the IMAGE alone - `.work-card:hover .slot`
+   lifts the screenshot and leaves the title, description and kicker still.
+   Adding the card to the shared lift moved the whole block, text included, and
+   the founder rejected that on sight: "just image not text on hover".
+   Two lifts were also stacking - the card rose 4px and the image rose again
+   inside it. Leave the card still and let the image move. */
+/* MATCHED TO THE CASE-STUDIES IMAGE, which is the reference the founder named:
+   `.work-card .slot` lifts 4px with a 3-degree tilt and the shared
+   --depth-shadow over 0.4s. These boxes were doing a flat 3px at 0.28s with a
+   bespoke shadow, so two things that are meant to feel the same did not. Same
+   numbers, same token, same duration. */
+.service-card.service-card,
+.ins-card.ins-card,
+.mini-card.mini-card,
+.arc-item.arc-item {
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.15s ease;
+}
+
+/* `:hover` alone would leave a keyboard user with no equivalent feedback, and
+   these cards contain links. The lift is small on purpose - 3px reads as
+   responsive, 8px reads as a toy. */
+.service-card.service-card:hover,
+.ins-card.ins-card:hover,
+.mini-card.mini-card:hover,
+.arc-item.arc-item:hover,
+.service-card.service-card:focus-within,
+.ins-card.ins-card:focus-within,
+.mini-card.mini-card:focus-within,
+.arc-item.arc-item:focus-within {
+  /* NO rotateX - the founder rejected the tilt on sight. A straight lift,
+     so `perspective()` would do nothing and is dropped with it. The depth
+     shadow and the 0.4s timing still come from the case-studies image he
+     named as the reference. */
+  transform: translateY(-4px);
+  box-shadow: var(--depth-shadow);
+}
+
+/* Touch screens report hover in ways that leave a card stuck in its hovered
+   state after a tap. Limit the movement to devices that can actually hover. */
+@media (hover: none) {
+  /* Doubled to match the rules above. A media query adds NO specificity, so a
+     single-class override here would simply lose to the (0,2,1) hover rule and
+     leave the lift stuck on a touch device - the exact thing this block is for.
+     Raising specificity anywhere means raising it in every override of it. */
+  .service-card.service-card:hover,
+  .ins-card.ins-card:hover,
+  .mini-card.mini-card:hover,
+  .arc-item.arc-item:hover {
+    transform: none;
+    box-shadow: none;
+  }
+}
+
+/* ---- the rest of the interactive surface --------------------------------- */
+
+/* FOUND BY ENUMERATING, NOT BY CLICKING AROUND. An audit of every `:hover` and
+   `:focus-visible` rule in the stylesheets found 56 that change an animatable
+   property, of which 13 had no transition on their base selector and therefore
+   SNAPPED. They are listed here rather than patched in thirteen places, so the
+   set is visible and a fourteenth is obvious when it appears.
+   (The audit first reported 20. Seven were `.rs__step` selectors, which already
+   carry `transition: transform 0.35s ease` - the checking heuristic was too
+   loose, and the list below is the verified remainder.) */
+.nav__cta,
+.nav__drop-summary,
+.nav__drop-panel .nav__drop-hub,
+.site-footer .privacy-trigger,
+.groupband__name,
+.door__cta,
+.filter,
+.privacy-panel__close,
+.asst-launch,
+.asst-chip,
+.asst-offer,
+.showcase__tab,
+.demo__btn {
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* Colour and shadow stay; only movement goes. Same reasoning as the cards:
+     a colour easing is not motion, and removing it costs clarity for no gain. */
+  .nav__cta,
+  .nav__drop-summary,
+  .nav__drop-panel .nav__drop-hub,
+  .site-footer .privacy-trigger,
+  .groupband__name,
+  .door__cta,
+  .filter,
+  .privacy-panel__close,
+  .asst-launch,
+  .asst-chip,
+  .asst-offer,
+  .showcase__tab,
+  .demo__btn {
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease,
+      border-color 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .service-card.service-card,
+  .ins-card.ins-card,
+  .mini-card.mini-card,
+  .arc-item.arc-item {
+    transition: box-shadow 0.28s ease, border-color 0.28s ease;
+  }
+
+  /* The shadow stays - it is depth, not motion - but nothing moves. */
+  .service-card.service-card:hover,
+  .ins-card.ins-card:hover,
+  .mini-card.mini-card:hover,
+  .arc-item.arc-item:hover,
+  .service-card.service-card:focus-within,
+  .ins-card.ins-card:focus-within,
+  .mini-card.mini-card:focus-within,
+  .arc-item.arc-item:focus-within {
+    transform: none;
+  }
+}
+
+
+/* ---- the site-wide box ---------------------------------------------------- */
+
+/* `.card` is the bordered box used across 37 files - "What we build", "What we
+   do", the capability grids on every service page. It had NO hover of its own;
+   the only `.card:hover` rules in the stylesheet drive descendants (`.rs__*`).
+   The founder asked for a border, a lift on Y, and a shadow.
+
+   THE CLASS IS DOUBLED to (0,2,0). This stylesheet arrives by an @import at the
+   TOP of globals.css, so at equal specificity globals.css wins every tie and the
+   `transition` here would never apply.
+
+   THE BORDER NARROWS TO 1px AND THE PADDING ABSORBS IT. `.card` carries a 2px
+   border by founder instruction of 2026-09-22 and a 1px hover border by his
+   instruction of 2026-09-29; 2+28 = 1+29 satisfies both without moving anything.
+   An earlier revision of this comment said the width must never change, which
+   was true only because that revision had no compensation. */
+.card.card {
+  /* ONLY COMPOSITED AND PAINT PROPERTIES ARE TRANSITIONED HERE. transform is
+     composited, box-shadow and border-color are paint-only; none of them can
+     move a neighbour. `border-width` and `padding` are DELIBERATELY ABSENT and
+     must never be added - see the hover rule for what happens when they are. */
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.2s ease;
+}
+
+.card.card:hover,
+.card.card:focus-within {
+  /* GEOMETRY IS DELIBERATELY UNTOUCHED. An earlier revision narrowed the border
+     to 1px on hover and added the lost pixel back as padding (2+28 = 1+29), on
+     the founder's instruction of 2026-09-29 for a literal 1px hover border.
+
+     THAT COMPENSATION CANNOT BE MADE SAFE AND WAS WITHDRAWN 2026-09-30, after he
+     reported "when i hover last box first 3 box size shrink all together".
+     Reproduced and measured on /ai-and-automation: the four cards went from 397.54px
+     to 395.26px together.
+
+     The reason is that the padding half of the compensation is not always ours to
+     set. Cards carry INLINE padding in places - `components/sections.tsx` renders
+     `style={{padding: 26px}}`, and an inline style beats any stylesheet rule. So
+     on hover `border-width: 1px` applied while `padding: 29px` was ignored: 2+26
+     became 1+26, the card lost 2px of height, and because the grid row stretches,
+     EVERY card in the row shrank with it.
+
+     Any scheme where one property must compensate for another is only as good as
+     its assumption about the second, and here the second is set per-instance at
+     three sites, one of them a shared section component. So the hover now changes
+     only paint: colour and shadow, plus a composited transform. Nothing it touches
+     can alter layout, whatever the padding happens to be.
+
+     To get a genuinely 1px border the resting border must BE 1px - a one-line
+     change to `.card`, which would then conflict with his 2px instruction of
+     2026-09-22. That is his call, not a thing to infer. */
+  transform: translate3d(0, -4px, 0);
+  border-color: var(--brand);
+  box-shadow: var(--depth-shadow);
+}
+
+/* A tap on a touch screen leaves :hover stuck on, so the lift and shadow are
+   limited to devices that can actually hover. The border still responds. */
+@media (hover: none) {
+  .card.card:hover {
+    transform: none;
+    box-shadow: var(--shadow-card);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* Colour and depth stay; only the movement goes. */
+  .card.card {
+    transition: box-shadow 0.4s ease, border-color 0.2s ease;
+  }
+
+  .card.card:hover,
+  .card.card:focus-within {
+    transform: none;
+  }
+}
+
+/* ------------------------------------------------------------------- .tile ---
+   `.tile` IS A CARD TO EVERYONE EXCEPT THE STYLESHEET, and it had no hover at
+   all. The founder reported this on 2026-09-30 - "these cards still do nothing
+   on hover" - looking at /software-engineering, whose grid is built from tiles.
+
+   IT WAS MISSED BECAUSE THE EARLIER PASS MATCHED CLASS NAMES RATHER THAN WHAT A
+   VISITOR SEES AS A BOX. His instruction was "box, see it all website"; `.tile`
+   is the second most used box on the site - 29 occurrences across 24 files,
+   against `.card`'s 57 across 39 - and it was never in the list.
+
+   Simpler than `.card`: `.tile` already rests at `border: 1px`, so the hover
+   changes NO geometry and there is nothing to compensate. Only composited and
+   paint properties are transitioned, per ADR-0059.
+
+   Doubled to (0,2,0) for the reason recorded above: this file arrives by an
+   @import at the TOP of globals.css, so at equal specificity globals.css wins
+   every tie. */
+.tile.tile {
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.2s ease;
+}
+
+.tile.tile:hover,
+.tile.tile:focus-within {
+  transform: translate3d(0, -4px, 0);
+  border-color: var(--brand);
+  box-shadow: var(--depth-shadow);
+}
+
+@media (hover: none) {
+  .tile.tile:hover {
+    transform: none;
+    box-shadow: var(--shadow-tile);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile.tile {
+    transition: box-shadow 0.4s ease, border-color 0.2s ease;
+  }
+
+  .tile.tile:hover,
+  .tile.tile:focus-within {
+    transform: none;
+  }
+}

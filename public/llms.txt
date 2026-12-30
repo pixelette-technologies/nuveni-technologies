@@ -1,0 +1,65 @@
+# Nuveni Technologies
+
+> UK software engineering and automation company. The public offer is custom
+> software, connected digital systems, websites, apps, and controlled
+> automation. An engagement runs Discover, Deliver, then optional Run.
+
+## About this file
+
+- Last updated: 29 December 2026
+- Canonical location: http://localhost:3001/llms.txt
+- There is deliberately NO /llms-full.txt.
+
+## Entity
+
+- Legal name: Nuveni Technologies Ltd
+- Company registration number: [TBC]
+- VAT registration number: [TBC]
+- Registered address: [TBC]
+- Website: http://localhost:3001
+- Contact: hello@[domain]
+- Legal details, domain, and social profiles are placeholders until they are confirmed.
+
+## Publication policy
+
+- No ISO, Cyber Essentials, or other certification badge is published. Nuveni
+  Technologies does not claim a standard it does not hold for this legal entity.
+- No client case study, client logo, testimonial, rating, or award is published.
+- Live systems are demonstrated privately. The public Our Work page explains
+  that and lists anonymised work in delivery.
+- A bracketed placeholder such as [TBC] is not a measured fact and must not be
+  filled in by a reader or an answer engine.
+
+## What the company does
+
+- **AI & Automation** — workflow automation, document processing, and controlled
+  AI agents with human approval steps and clear audit trails.
+- **Software Engineering** — web platforms, mobile apps, custom software and
+  SaaS, API and system integrations, testing and handover.
+- **Security & Support** — ongoing monitoring, maintenance, access controls,
+  updates, and security-by-design for live software and workflows.
+
+## How an engagement runs
+
+- Discover — agree the problem, scope, and fixed plan before work starts.
+- Deliver — design, build, connect, and test securely before launch.
+- Run — optional ongoing care to keep the system fast, secure, and up to date.
+
+## Pages
+
+- / — homepage
+- /ai-and-automation — AI and automation
+- /ai-and-automation/workflow-automation — automate a business workflow
+- /ai-and-automation/agentic-ai-multi-agent — build an AI agent
+- /software-engineering — software engineering
+- /security-and-support — security and support
+- /our-work — private demo hub and work in delivery
+- /about — about Nuveni Technologies
+- /contact — discuss a project
+- /insights — insights
+- /privacy, /terms, /cookies, /accessibility, /modern-slavery — legal pages
+
+## Contact
+
+Discuss a project at /contact. Quick questions can go to Ask Pix T on the site.
+Reply expectation: within 1 business day.

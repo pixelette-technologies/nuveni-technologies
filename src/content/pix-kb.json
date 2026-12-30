@@ -1,0 +1,2348 @@
+{
+ "builtFrom": "src/app/**/page.tsx",
+ "counts": {
+  "pages": 29,
+  "faqs": 146,
+  "pointers": 0,
+  "sections": 163
+ },
+ "docs": [
+  {
+   "kind": "page",
+   "title": "About",
+   "text": "Nuveni Technologies is a UK software engineering and automation company built to solve real operational problems.",
+   "path": "/about"
+  },
+  {
+   "kind": "section",
+   "title": "Who we are",
+   "text": "A UK-based software engineering and automation company built to solve real operational problems without consultancy bloat or unvetted freelancers.",
+   "path": "/about",
+   "page": "About"
+  },
+  {
+   "kind": "section",
+   "title": "How we are structured",
+   "text": "UK-led commercial and programme oversight, backed by specialist engineering, QA, and security capability scaled to each project.",
+   "path": "/about",
+   "page": "About"
+  },
+  {
+   "kind": "section",
+   "title": "Our standards",
+   "text": "Agreed scope and ownership upfront, human-in-the-loop controls on sensitive automation, regional data residency options, and documented handover.",
+   "path": "/about",
+   "page": "About"
+  },
+  {
+   "kind": "section",
+   "title": "Where we work",
+   "text": "Supporting SMEs and founders across the UK, Middle East, and US.",
+   "path": "/about",
+   "page": "About"
+  },
+  {
+   "kind": "page",
+   "title": "Accessibility",
+   "text": "How this website is built for accessibility, what we have tested, what we know is not perfect, and how to tell us when something does not work.",
+   "path": "/accessibility"
+  },
+  {
+   "kind": "page",
+   "title": "AI Agents & Multi-Agent Systems",
+   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "path": "/ai-and-automation/agentic-ai-multi-agent"
+  },
+  {
+   "kind": "page",
+   "title": "Data & Integration for AI",
+   "text": "Entitlement-aware retrieval, context and semantic layers, MCP integration to systems of record, lineage and provenance, and legacy enablement.",
+   "path": "/ai-and-automation/data-and-integration"
+  },
+  {
+   "kind": "section",
+   "title": "Entitlement-aware retrieval",
+   "text": "The hard part of enterprise AI is not retrieval, it is retrieval that respects who is allowed to see what. We model permissions first and index second.",
+   "path": "/ai-and-automation/data-and-integration",
+   "page": "Data & Integration for AI"
+  },
+  {
+   "kind": "section",
+   "title": "Context and semantic layers",
+   "text": "A stable vocabulary between your systems and the model, so the answer does not change because someone renamed a column.",
+   "path": "/ai-and-automation/data-and-integration",
+   "page": "Data & Integration for AI"
+  },
+  {
+   "kind": "section",
+   "title": "MCP integration to systems of record",
+   "text": "CRM, ERP, case management, document stores and internal APIs. MCP has won as a connector standard; the unsolved parts are identity, audit and gateway policy, which is where the work is.",
+   "path": "/ai-and-automation/data-and-integration",
+   "page": "Data & Integration for AI"
+  },
+  {
+   "kind": "section",
+   "title": "Evaluation and observability",
+   "text": "Instrumented from day one on open standards, so you are never locked into whoever is monitoring you. This is also what makes the run contract possible.",
+   "path": "/ai-and-automation/data-and-integration",
+   "page": "Data & Integration for AI"
+  },
+  {
+   "kind": "section",
+   "title": "Lineage and provenance",
+   "text": "Where an answer came from, which documents, which version, at what time. Your auditor will ask, and so will your customer.",
+   "path": "/ai-and-automation/data-and-integration",
+   "page": "Data & Integration for AI"
+  },
+  {
+   "kind": "section",
+   "title": "Legacy enablement",
+   "text": "Long-lived systems that resist change. AI coding gains are large on greenfield and close to nothing on complex legacy, which is precisely why this stays human work.",
+   "path": "/ai-and-automation/data-and-integration",
+   "page": "Data & Integration for AI"
+  },
+  {
+   "kind": "faq",
+   "title": "What is the biggest barrier to getting value from enterprise AI?",
+   "text": "Data readiness and access, not model capability. 58% name data readiness and access as their number one barrier (KPMG 2026), 72% cite data quality as the top obstacle (Deloitte Private 2026), and three in four UK professional services firms are unready on data, orchestration and monitoring (GOV.UK 2026).",
+   "path": "/ai-and-automation/data-and-integration",
+   "page": "Data & Integration for AI"
+  },
+  {
+   "kind": "faq",
+   "title": "What is entitlement-aware retrieval?",
+   "text": "Retrieval that respects who is allowed to see what. Permissions are modelled first and the index is built second, so a model can reach the information it needs and nothing it should not. It is the part of enterprise RAG that most often stops a rollout.",
+   "path": "/ai-and-automation/data-and-integration",
+   "page": "Data & Integration for AI"
+  },
+  {
+   "kind": "faq",
+   "title": "Do you use MCP to connect to systems of record?",
+   "text": "Yes. MCP has effectively won as a connector standard for CRM, ERP, case management, document stores and internal APIs. The unsolved parts are identity, audit and gateway policy, which is where the engineering work actually sits.",
+   "path": "/ai-and-automation/data-and-integration",
+   "page": "Data & Integration for AI"
+  },
+  {
+   "kind": "page",
+   "title": "AI Evaluation & Observability",
+   "text": "Golden datasets graded pass or fail, judges calibrated against human labels, regression checks, and drift detection including judge drift.",
+   "path": "/ai-and-automation/evaluation-and-observability"
+  },
+  {
+   "kind": "section",
+   "title": "Golden datasets",
+   "text": "A maintained set of at least 100 labelled examples per system, built from real cases rather than invented ones, and versioned alongside the code that is graded against it.",
+   "path": "/ai-and-automation/evaluation-and-observability",
+   "page": "AI Evaluation & Observability"
+  },
+  {
+   "kind": "section",
+   "title": "Pass or fail, not one to five",
+   "text": "Binary grading against an agreed definition of correct. A five-point scale hides disagreement inside the middle three points and makes a regression impossible to detect.",
+   "path": "/ai-and-automation/evaluation-and-observability",
+   "page": "AI Evaluation & Observability"
+  },
+  {
+   "kind": "section",
+   "title": "Judge calibration",
+   "text": "Where a model does the grading, it is calibrated against human labels before it is relied on, and re-calibrated on a schedule. An uncalibrated judge is an opinion with a number attached.",
+   "path": "/ai-and-automation/evaluation-and-observability",
+   "page": "AI Evaluation & Observability"
+  },
+  {
+   "kind": "section",
+   "title": "Regression checks on every release",
+   "text": "The suite runs before a change ships. Below the acceptance threshold means it does not ship, and that threshold is agreed before the build rather than negotiated after it.",
+   "path": "/ai-and-automation/evaluation-and-observability",
+   "page": "AI Evaluation & Observability"
+  },
+  {
+   "kind": "section",
+   "title": "Drift detection, including judge drift",
+   "text": "Input distribution drift, silent model version changes by a supplier, and movement in the evaluator’s own behaviour. The third is the one most teams never watch.",
+   "path": "/ai-and-automation/evaluation-and-observability",
+   "page": "AI Evaluation & Observability"
+  },
+  {
+   "kind": "section",
+   "title": "Open standards throughout",
+   "text": "Instrumented on open standards from day one, so you are never locked into whoever happens to be monitoring you, and can take the measurement with you.",
+   "path": "/ai-and-automation/evaluation-and-observability",
+   "page": "AI Evaluation & Observability"
+  },
+  {
+   "kind": "section",
+   "title": "How we measure an AI system",
+   "text": "The same approach on every engagement, published so you can check it before you buy anything.",
+   "path": "/ai-and-automation/evaluation-and-observability",
+   "page": "AI Evaluation & Observability"
+  },
+  {
+   "kind": "faq",
+   "title": "Why grade AI output pass or fail rather than on a one-to-five scale?",
+   "text": "Because a five-point scale hides disagreement inside the middle three points, which makes regressions impossible to detect reliably. Binary grading against an agreed definition of correct forces the definition to be written down, and makes a change in quality visible the moment it happens.",
+   "path": "/ai-and-automation/evaluation-and-observability",
+   "page": "AI Evaluation & Observability"
+  },
+  {
+   "kind": "faq",
+   "title": "What is judge drift and why does it matter?",
+   "text": "Judge drift is movement in the behaviour of the model doing the grading, as opposed to drift in the input data or a silent version change by a supplier. It matters because it silently invalidates your quality measurements: the system looks stable while the instrument measuring it has moved.",
+   "path": "/ai-and-automation/evaluation-and-observability",
+   "page": "AI Evaluation & Observability"
+  },
+  {
+   "kind": "faq",
+   "title": "When should evaluation be built into an AI system?",
+   "text": "At the start. Evaluation designed in from day one is what makes an acceptance threshold enforceable and a support-and-run contract possible. Evaluation bolted on after an incident can only tell you what is happening now, not what changed.",
+   "path": "/ai-and-automation/evaluation-and-observability",
+   "page": "AI Evaluation & Observability"
+  },
+  {
+   "kind": "page",
+   "title": "NLP, Speech & Vision",
+   "text": "Extraction, classification, sentiment, speech and image or video intelligence, built where the use case supports it and graded against a definition of correct.",
+   "path": "/ai-and-automation/language-speech-vision"
+  },
+  {
+   "kind": "section",
+   "title": "Document extraction",
+   "text": "Pulling structured fields out of invoices, forms, contracts, statements and correspondence, including the scanned, rotated and photographed versions that arrive in real post rooms.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "section",
+   "title": "Classification and routing",
+   "text": "Deciding what a message, case or document is and where it should go. Usually the highest-value language task in a business, and the least glamorous.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "section",
+   "title": "Sentiment and theme analysis",
+   "text": "What customers are actually saying across reviews, tickets and calls, aggregated into themes a team can act on rather than a single number nobody acts on.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "section",
+   "title": "Speech to text and voice interfaces",
+   "text": "Transcription, diarisation, call summarisation and voice-driven interaction, with accent and audio-quality performance measured on your recordings rather than a vendor benchmark.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "section",
+   "title": "Image and video intelligence",
+   "text": "Detection, classification, condition assessment and quality checking, where the visual task is defined tightly enough for a consistent answer to exist.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "section",
+   "title": "Multilingual handling",
+   "text": "Detection, translation and language-specific behaviour, with the accuracy stated per language instead of averaged into a flattering headline.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "section",
+   "title": "Define correct first",
+   "text": "Two people labelling the same hundred documents will disagree. Where they disagree, no system can be graded, so the definition is settled before the build.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "section",
+   "title": "Confidence drives routing",
+   "text": "High-confidence output flows through; low-confidence output goes to a person. That threshold is the main control you have, and it is yours to set.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "section",
+   "title": "Measured on your material",
+   "text": "Performance on a public benchmark tells you very little about performance on your forms, your accents and your photographs.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "section",
+   "title": "Accuracy stated per class",
+   "text": "An overall figure hides the category that matters. We report per class, including the rare ones, because that is where the cost of an error usually lives.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "faq",
+   "title": "What language, speech and vision work do you take on?",
+   "text": "Document extraction, classification and routing, sentiment and theme analysis, speech to text with diarisation and summarisation, image and video intelligence, and multilingual handling. The qualifier that matters is whether the use case supports it: the task has to be defined tightly enough that a consistent correct answer exists.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "faq",
+   "title": "How accurate will an extraction or classification system be?",
+   "text": "That cannot honestly be answered before it is measured on your own material, because performance on public benchmarks says little about performance on your forms, accents and photographs. The engagement establishes accuracy per class against a labelled set built from real cases, and the confidence threshold that routes uncertain output to a person is set from those results.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "faq",
+   "title": "What happens to the cases the system is unsure about?",
+   "text": "They go to a person. Confidence-based routing is the primary control in this category: high-confidence output flows through, low-confidence output is queued for human review with the reason attached, and the volume in that queue is reported so the threshold can be tuned deliberately rather than discovered.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "page",
+   "title": "LLM Integration & RAG",
+   "text": "Add model intelligence to existing products with retrieval, permissions and grounded context, rather than a chat box bolted to the side.",
+   "path": "/ai-and-automation/llm-integration-rag"
+  },
+  {
+   "kind": "section",
+   "title": "Retrieval over your own content",
+   "text": "Documents, records, tickets, policies and the knowledge that currently lives in three systems and one person’s head. Chunking, indexing and ranking designed around how the content is actually written.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "section",
+   "title": "Permissions and entitlements",
+   "text": "Retrieval that respects who is allowed to see what. Permissions are modelled first and the index is built second, because a model that can reach everything is a data-protection incident waiting for a prompt.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "section",
+   "title": "Grounded answers with citations",
+   "text": "Output tied to the source passages it came from, so a reader can check it. Ungrounded fluency is the single most expensive failure mode in this category.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "section",
+   "title": "Context and prompt engineering",
+   "text": "What goes into the window, in what order, at what cost, with the assembly written as code that can be tested rather than a string somebody edits in production.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "section",
+   "title": "Model selection, routing and fallback",
+   "text": "Which model handles which class of request, what happens when a provider degrades, and how you move between them without rewriting the product.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "section",
+   "title": "Cost and latency budgets",
+   "text": "Tokens per unit of work, caching, batching and an agreed response-time target, so the feature is affordable at the volume you actually expect.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "section",
+   "title": "It answers confidently from nothing",
+   "text": "No grounding, no citation, no refusal path. The fix is retrieval design and an explicit “I do not know”, not a sterner prompt.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "section",
+   "title": "It answers from documents the user may not see",
+   "text": "Entitlements were applied to the application and not to the index. This is the failure that stops enterprise rollouts.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "section",
+   "title": "It was right in the demonstration",
+   "text": "A handful of questions is not a test set. Without a graded golden set you have an anecdote with a launch date.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "section",
+   "title": "It cost four times the estimate",
+   "text": "Context assembled without a budget, no caching, and a model chosen for the hardest request and used for all of them.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "section",
+   "title": "What the integration involves",
+   "text": "The model is the smallest decision in this list. Everything else is what determines whether the feature is reliable, affordable and defensible.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "section",
+   "title": "All of them are design problems, not model problems",
+   "text": "Every one of these is recoverable, and every one is considerably cheaper to prevent than to discover in front of a customer.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "faq",
+   "title": "What is RAG and when is it the right approach?",
+   "text": "Retrieval-augmented generation means the model answers from passages retrieved out of your own content at the time of the question, rather than from what it absorbed in training. It is the right approach when answers must reflect current, organisation-specific material and must be checkable against a source, which covers most enterprise knowledge use cases.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "faq",
+   "title": "Can you add AI to a product we already have?",
+   "text": "Yes, and it is one of the most common engagements. Model or agent capability is integrated into an existing application, knowledge base or workflow while preserving the systems, permissions and controls already in place, rather than requiring the product to be rebuilt around the feature.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "faq",
+   "title": "Can you build a chatbot for our business?",
+   "text": "Usually what is wanted is not a chatbot in the 2017 sense but an assistant that answers from your own documents, records and policies, respects who is allowed to see what, and cites the passage it answered from. That is retrieval work rather than conversation design, and it is what this page describes. Where the need genuinely is a scripted flow over a handful of known questions, a simpler tool is cheaper and we will say so rather than build a model into it.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "faq",
+   "title": "How do you stop a model answering from documents a user is not allowed to see?",
+   "text": "By modelling permissions before the index is built, so entitlements are enforced at retrieval rather than applied afterwards in the application layer. Retrieval that respects who is allowed to see what is the part of enterprise RAG that most often decides whether a rollout goes ahead.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "page",
+   "title": "AI & Automation",
+   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "path": "/ai-and-automation"
+  },
+  {
+   "kind": "section",
+   "title": "Automate a business workflow",
+   "text": "Process documents and requests, route work for review and move approved information between systems.",
+   "path": "/ai-and-automation",
+   "page": "AI & Automation"
+  },
+  {
+   "kind": "section",
+   "title": "Build an AI agent",
+   "text": "Give an agent a defined task, access to approved tools and clear limits on what it can do. Include human approval where it matters.",
+   "path": "/ai-and-automation",
+   "page": "AI & Automation"
+  },
+  {
+   "kind": "page",
+   "title": "Production AI Systems",
+   "text": "AI built into a named business process, with the process redesigned around it. Agentic only where the task earns it. Human review by default.",
+   "path": "/ai-and-automation/production-ai-systems"
+  },
+  {
+   "kind": "section",
+   "title": "Claims and case handling",
+   "text": "Intake, triage, evidence gathering and a drafted decision with the reasoning attached. Human sign-off retained.",
+   "path": "/ai-and-automation/production-ai-systems",
+   "page": "Production AI Systems"
+  },
+  {
+   "kind": "section",
+   "title": "Client reporting",
+   "text": "Recurring reports assembled from systems of record, in house voice, with every figure traceable to its source.",
+   "path": "/ai-and-automation/production-ai-systems",
+   "page": "Production AI Systems"
+  },
+  {
+   "kind": "section",
+   "title": "Document production",
+   "text": "Regulated correspondence and structured documents where the template is known and the content is not.",
+   "path": "/ai-and-automation/production-ai-systems",
+   "page": "Production AI Systems"
+  },
+  {
+   "kind": "section",
+   "title": "Back-office exceptions",
+   "text": "The exception queue: mismatches, missing data, things that fell out of the happy path.",
+   "path": "/ai-and-automation/production-ai-systems",
+   "page": "Production AI Systems"
+  },
+  {
+   "kind": "section",
+   "title": "Underwriting support",
+   "text": "Assembling the pack, flagging the anomalies, and never making the decision.",
+   "path": "/ai-and-automation/production-ai-systems",
+   "page": "Production AI Systems"
+  },
+  {
+   "kind": "section",
+   "title": "Knowledge and internal copilots",
+   "text": "Useful, and honestly the hardest to attach a number to. We will say so before you fund it.",
+   "path": "/ai-and-automation/production-ai-systems",
+   "page": "Production AI Systems"
+  },
+  {
+   "kind": "section",
+   "title": "Evaluation suite",
+   "text": "100+ example golden set, binary pass or fail, judge calibrated against human labels.",
+   "path": "/ai-and-automation/production-ai-systems",
+   "page": "Production AI Systems"
+  },
+  {
+   "kind": "section",
+   "title": "Acceptance thresholds",
+   "text": "Agreed before build, not negotiated after. Below threshold means it does not ship.",
+   "path": "/ai-and-automation/production-ai-systems",
+   "page": "Production AI Systems"
+  },
+  {
+   "kind": "section",
+   "title": "Escalation design",
+   "text": "What the system refuses to do alone, and who picks it up when it does.",
+   "path": "/ai-and-automation/production-ai-systems",
+   "page": "Production AI Systems"
+  },
+  {
+   "kind": "section",
+   "title": "Runbook",
+   "text": "So your team can operate it, whether or not you keep us on to do it.",
+   "path": "/ai-and-automation/production-ai-systems",
+   "page": "Production AI Systems"
+  },
+  {
+   "kind": "faq",
+   "title": "When should a workflow use an AI agent, and when should it not?",
+   "text": "Use an agent when the path genuinely varies per case, the system must choose among tools, and a wrong step is recoverable and reviewable. Do not use one when the process is stable, the steps are known, the output is regulated, or nobody can articulate what \"correct\" looks like well enough to grade it.",
+   "path": "/ai-and-automation/production-ai-systems",
+   "page": "Production AI Systems"
+  },
+  {
+   "kind": "faq",
+   "title": "Are most \"agentic\" products actually agentic?",
+   "text": "No. 17% of organisations have deployed AI agents, over 40% of agentic projects are forecast to be cancelled by the end of 2027 on cost, unclear value or inadequate controls, and of the thousands of vendors claiming agentic capability Gartner assesses roughly 130 as genuinely agentic. Much of what is sold as agentic should be a deterministic workflow with one model call in it, which is cheaper, faster and auditable.",
+   "path": "/ai-and-automation/production-ai-systems",
+   "page": "Production AI Systems"
+  },
+  {
+   "kind": "faq",
+   "title": "What ships alongside a production AI system?",
+   "text": "An evaluation suite with a 100+ example golden set graded pass or fail and a judge calibrated against human labels; acceptance thresholds agreed before the build; an escalation design defining what the system refuses to do alone; and a runbook so your own team can operate it.",
+   "path": "/ai-and-automation/production-ai-systems",
+   "page": "Production AI Systems"
+  },
+  {
+   "kind": "page",
+   "title": "AI Support & Run",
+   "text": "Optional help after handover for a live AI workflow: evaluation, drift detection and cost control. Response arrangements are agreed with the client.",
+   "path": "/ai-and-automation/support-and-run"
+  },
+  {
+   "kind": "section",
+   "title": "Continuous evaluation",
+   "text": "Every release and a sampled share of live traffic scored against agreed acceptance thresholds, with the judge itself calibrated against human labels.",
+   "path": "/ai-and-automation/support-and-run",
+   "page": "AI Support & Run"
+  },
+  {
+   "kind": "section",
+   "title": "Drift, including judge drift",
+   "text": "Input distribution drift, silent model version changes by your supplier, and movement in the evaluator’s own behaviour. The third is the one most people never watch.",
+   "path": "/ai-and-automation/support-and-run",
+   "page": "AI Support & Run"
+  },
+  {
+   "kind": "section",
+   "title": "Cost control",
+   "text": "Token spend per unit of work, budget alerts, caching and batching, and a recommendation each quarter on whether a cheaper model would hold quality.",
+   "path": "/ai-and-automation/support-and-run",
+   "page": "AI Support & Run"
+  },
+  {
+   "kind": "section",
+   "title": "Incident response",
+   "text": "A named responder, a rollback procedure, and a written post-incident note. The response arrangement is agreed with the client.",
+   "path": "/ai-and-automation/support-and-run",
+   "page": "AI Support & Run"
+  },
+  {
+   "kind": "section",
+   "title": "Quarterly improvement",
+   "text": "One release a quarter aimed at the metric in your baseline, with the change in that metric reported rather than the work delivered.",
+   "path": "/ai-and-automation/support-and-run",
+   "page": "AI Support & Run"
+  },
+  {
+   "kind": "section",
+   "title": "Output quality",
+   "text": "Whether sampled work met the agreed definition of correct, and whether that has moved since the last report.",
+   "path": "/ai-and-automation/support-and-run",
+   "page": "AI Support & Run"
+  },
+  {
+   "kind": "section",
+   "title": "Cost",
+   "text": "What it cost to run the system, set against the work done and the budget you agreed.",
+   "path": "/ai-and-automation/support-and-run",
+   "page": "AI Support & Run"
+  },
+  {
+   "kind": "section",
+   "title": "What broke",
+   "text": "Incidents in the month, what caused them, and the response that was agreed for the systems under contract.",
+   "path": "/ai-and-automation/support-and-run",
+   "page": "AI Support & Run"
+  },
+  {
+   "kind": "section",
+   "title": "What the report tells you before you have to ask",
+   "text": "One report a month for each named production system. It covers output quality, the cost of running the system, and what broke.",
+   "path": "/ai-and-automation/support-and-run",
+   "page": "AI Support & Run"
+  },
+  {
+   "kind": "section",
+   "title": "Somebody has to own whether it still works",
+   "text": "That is what the contract is. Monitoring, investigation, retesting and improvement, with the response arrangement agreed for the systems under contract.",
+   "path": "/ai-and-automation/support-and-run",
+   "page": "AI Support & Run"
+  },
+  {
+   "kind": "section",
+   "title": "Service levels",
+   "text": "Scoped by the number of production systems under contract and the severity cover they need.",
+   "path": "/ai-and-automation/support-and-run",
+   "page": "AI Support & Run"
+  },
+  {
+   "kind": "section",
+   "title": "It does not have to be something we built",
+   "text": "We will take on systems we did not build, once a baseline tells us what we are inheriting.",
+   "path": "/ai-and-automation/support-and-run",
+   "page": "AI Support & Run"
+  },
+  {
+   "kind": "faq",
+   "title": "How is an AI support and run contract priced?",
+   "text": "Against the number of production systems under contract, not against headcount or hours. Watch covers one production system with monitoring, evaluation and a monthly report. Operate covers up to three systems and adds cost optimisation and a quarterly improvement release. Estate covers four or more systems, or a regulated environment needing named oversight. Scope, ownership and response arrangements are agreed with the client. Every contract is scoped and quoted after a conversation.",
+   "path": "/ai-and-automation/support-and-run",
+   "page": "AI Support & Run"
+  },
+  {
+   "kind": "faq",
+   "title": "What are the response times?",
+   "text": "They are agreed with you for the systems under contract. This site does not publish a standard hour. Each incident gets a named responder, a rollback procedure and a written post-incident note.",
+   "path": "/ai-and-automation/support-and-run",
+   "page": "AI Support & Run"
+  },
+  {
+   "kind": "faq",
+   "title": "Will Nuveni support an AI system it did not build?",
+   "text": "Yes, once a baseline establishes what is being inherited. Running what somebody else wrote is the clearest proof that this is a capability rather than a warranty on our own work.",
+   "path": "/ai-and-automation/support-and-run",
+   "page": "AI Support & Run"
+  },
+  {
+   "kind": "faq",
+   "title": "What is judge drift?",
+   "text": "Movement in the behaviour of the model doing the grading, as distinct from drift in the input data or a silent model version change by a supplier. Almost nobody watches it, and it quietly invalidates your quality measurements when it happens.",
+   "path": "/ai-and-automation/support-and-run",
+   "page": "AI Support & Run"
+  },
+  {
+   "kind": "page",
+   "title": "Workflow Automation",
+   "text": "Connect your systems so your team can see what needs attention and act with the right information. We build workflows that use AI where it helps and keep important decisions with your team.",
+   "path": "/ai-and-automation/workflow-automation"
+  },
+  {
+   "kind": "section",
+   "title": "Connect systems that hold different parts of the answer",
+   "text": "Bring together the records, rules and tools your team needs to act.",
+   "path": "/ai-and-automation/workflow-automation",
+   "page": "Workflow Automation"
+  },
+  {
+   "kind": "section",
+   "title": "Build in approvals and access limits",
+   "text": "Agree what an agent can read or change, who approves important actions and what happens when information is missing.",
+   "path": "/ai-and-automation/workflow-automation",
+   "page": "Workflow Automation"
+  },
+  {
+   "kind": "section",
+   "title": "Test, launch and maintain the workflow",
+   "text": "Test representative cases and exceptions, agree who owns the workflow after handover and offer ongoing support as systems and rules change.",
+   "path": "/ai-and-automation/workflow-automation",
+   "page": "Workflow Automation"
+  },
+  {
+   "kind": "page",
+   "title": "Discuss a project",
+   "text": "Tell us what you want to build, automate, or improve. One of us replies within 1 business day.",
+   "path": "/contact"
+  },
+  {
+   "kind": "faq",
+   "title": "Where do I find answers for a security questionnaire?",
+   "text": "Send us the questionnaire and we will complete it. Data handling, AI governance, incident response, control detail and certificate evidence go direct to your reviewer rather than being published on this site. Tell us what your review needs and who it should go to, and we will send what we can evidence.",
+   "path": "/contact",
+   "page": "Discuss a project"
+  },
+  {
+   "kind": "page",
+   "title": "Cookies and analytics",
+   "text": "What this website stores on your device, what it measures, and how to object. Written from an audit of the deployed site rather than from policy.",
+   "path": "/cookies"
+  },
+  {
+   "kind": "page",
+   "title": "How we work",
+   "text": "We help you decide what to build, review working software with you as it takes shape, and test it before launch.",
+   "path": "/how-we-work"
+  },
+  {
+   "kind": "section",
+   "title": "Agree what’s worth building",
+   "text": "A clear brief may only need a scoping conversation before we can prepare a proposal. Where questions remain about users, systems, data or feasibility, we agree what to investigate and how much work that needs.",
+   "path": "/how-we-work",
+   "page": "How we work"
+  },
+  {
+   "kind": "section",
+   "title": "See the work take shape",
+   "text": "Review working software with us as it takes shape, make decisions on key details and test it against what we agreed. Before launch, we agree the release plan, what we’ll hand over and who will look after the live system.",
+   "path": "/how-we-work",
+   "page": "How we work"
+  },
+  {
+   "kind": "page",
+   "title": "Insights",
+   "text": "Where an agent should act, where a person should review, and when simpler automation is enough. What we test before an AI system is ready for real work.",
+   "path": "/insights"
+  },
+  {
+   "kind": "section",
+   "title": "Where should AI agents actually work?",
+   "text": "Where an agent should act, where a person should review, and when simpler automation is enough.",
+   "path": "/insights",
+   "page": "Insights"
+  },
+  {
+   "kind": "section",
+   "title": "How we evaluate AI systems, and why we use pass or fail",
+   "text": "What we test before an AI system is ready for real work.",
+   "path": "/insights",
+   "page": "Insights"
+  },
+  {
+   "kind": "page",
+   "title": "Modern slavery statement",
+   "text": "Nuveni Technologies’ voluntary statement on modern slavery and human trafficking in its business and supply chain.",
+   "path": "/modern-slavery"
+  },
+  {
+   "kind": "page",
+   "title": "Our work",
+   "text": "Live systems are demonstrated privately to protect operational data. Request a private demo of workflow automation, AI agents, web platforms, or internal tools.",
+   "path": "/our-work"
+  },
+  {
+   "kind": "page",
+   "title": "Home",
+   "text": "Custom software, connected digital systems, websites, apps, and controlled automation for real operations.",
+   "path": "/"
+  },
+  {
+   "kind": "section",
+   "title": "AI & Automation",
+   "text": "Take repetitive work off your team’s plate with workflow automation, document processing, and controlled AI agents that keep human approval steps and a clear audit trail.",
+   "path": "/",
+   "page": "Home"
+  },
+  {
+   "kind": "section",
+   "title": "Software Engineering",
+   "text": "Build new web platforms, mobile apps, and custom business software. Improve existing products and connect the tools your team already relies on.",
+   "path": "/",
+   "page": "Home"
+  },
+  {
+   "kind": "section",
+   "title": "Security & Support",
+   "text": "Keep live software and workflows reliable, fast, and protected with security-by-design, access controls, monitoring, updates, and ongoing care.",
+   "path": "/",
+   "page": "Home"
+  },
+  {
+   "kind": "section",
+   "title": "Built for real customers",
+   "text": "Systems are designed around the people who use them, not around a generic template.",
+   "path": "/",
+   "page": "Home"
+  },
+  {
+   "kind": "section",
+   "title": "Connected to existing tools",
+   "text": "New work joins the software, data, and workflows the business already runs.",
+   "path": "/",
+   "page": "Home"
+  },
+  {
+   "kind": "section",
+   "title": "Supported by accountable people",
+   "text": "Named owners stay responsible for delivery, handover, and optional ongoing care.",
+   "path": "/",
+   "page": "Home"
+  },
+  {
+   "kind": "page",
+   "title": "Privacy notice",
+   "text": "How Nuveni Technologies uses, protects and manages personal information across our technology, services and business.",
+   "path": "/privacy"
+  },
+  {
+   "kind": "page",
+   "title": "Security & Support",
+   "text": "Optional ongoing support for live software, AI workflows and agents. We investigate issues, check AI quality after changes and plan improvements. Your team can run the system, or ask us to. Coverage, support hours and response arrangements are agreed before support begins.",
+   "path": "/security-and-support"
+  },
+  {
+   "kind": "section",
+   "title": "Current Situation",
+   "text": "Operations is asked to chase an order already on the way.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "section",
+   "title": "After retesting",
+   "text": "The workflow was updated and retested with both in-transit and delayed orders.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "section",
+   "title": "Keep live systems running",
+   "text": "Investigate and fix issues within agreed support arrangements, and maintain the integrations and dependencies your system relies on.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "section",
+   "title": "Check AI quality after changes",
+   "text": "Review agreed measures, investigate unexpected results and retest when data, models or connected tools change.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "section",
+   "title": "Plan improvements",
+   "text": "Prioritise fixes and enhancements with you, from a recurring issue to the next release.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "section",
+   "title": "For systems we built",
+   "text": "At handover, we agree what your team will operate and where you’d like ongoing help.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "section",
+   "title": "For systems already live",
+   "text": "We review the system, its dependencies and known issues before agreeing what we can take on.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "page",
+   "title": "Cloud & Data Engineering",
+   "text": "Cloud architecture, environments and infrastructure as code, plus pipelines, warehousing, APIs and the integrations into existing systems of record.",
+   "path": "/software-engineering/cloud-data-engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Cloud architecture",
+   "text": "Networking, compute, storage, identity and the boundaries between environments, designed around the product rather than around whichever managed service was in the last conference talk.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Environments and infrastructure as code",
+   "text": "Development, staging and production defined in code and reproducible. If an environment can only be recreated by the person who built it, you have a single point of failure with a payroll number.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Deployment and release",
+   "text": "Automated pipelines, staged rollout and a rollback that has actually been exercised. The point of a release process is that it is boring.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Observability and alerting",
+   "text": "Logs, metrics, traces and alerts on the paths that carry revenue, instrumented on open standards so you are never locked into whoever is monitoring you.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Resilience and recovery",
+   "text": "Backups that have been restored from, failure modes that have been rehearsed, and a written recovery expectation rather than an assumed one.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Cost engineering",
+   "text": "What the estate costs, which components drive it, and where an architectural change is worth more than another round of instance resizing.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Pipelines and ingestion",
+   "text": "Moving data from the systems that create it into the places that use it, with schedules, retries, schema handling and a way to tell when a load silently did nothing.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Warehousing and modelling",
+   "text": "A structure the business can query without three caveats per number, and definitions that survive somebody renaming a column.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "section",
+   "title": "APIs and service interfaces",
+   "text": "Documented, versioned access to data for the applications, partners and teams that need it, with authentication and entitlements designed first.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Integration into systems of record",
+   "text": "CRM, ERP, finance, case management and document stores. Most data problems are integration problems wearing a reporting costume.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Quality, lineage and provenance",
+   "text": "Where a figure came from, which source, which version, at what time. Your auditor will ask, and so will the first person who disagrees with the number.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Model-serving layers",
+   "text": "Where AI is part of the product, the serving, caching and evaluation hooks it needs, built as infrastructure rather than bolted to the application.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Infrastructure that holds under production load",
+   "text": "AWS, Azure and Google Cloud, with Kubernetes where the workload justifies it and without it where it does not.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Pipelines, models and the integrations underneath them",
+   "text": "The layer underneath that decides whether reporting, automation and any AI you later buy are possible at all.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "faq",
+   "title": "Which cloud platforms do you work in?",
+   "text": "AWS, Azure and Google Cloud, with Kubernetes where the workload justifies it. The platform is usually a constraint set by the client rather than a preference we impose, and the architecture is designed around the product and its operating requirements either way.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "faq",
+   "title": "What is the difference between cloud engineering and data engineering here?",
+   "text": "Cloud engineering is where the system runs: environments, deployment, observability, resilience and cost. Data engineering is what moves through it: pipelines, warehousing, APIs, integration into systems of record, and the lineage that lets you defend a number. Most engagements need both, which is why they sit on one page.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "faq",
+   "title": "Do you do this work without also building the application?",
+   "text": "Yes. Cloud architecture, environment rebuilds, pipeline work and integration layers are all deliverable against an existing estate, and are a common first engagement where the application itself is sound but the infrastructure or data layer underneath it is not.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "page",
+   "title": "Custom Software & SaaS",
+   "text": "Multi-tenant SaaS, internal platforms and customer-facing products, designed and engineered from specification through to production rather than to a prototype.",
+   "path": "/software-engineering/custom-software-saas"
+  },
+  {
+   "kind": "section",
+   "title": "Multi-tenant SaaS products",
+   "text": "Tenancy model, entitlements, plan logic, onboarding and the administration surface behind them. The parts that are cheap to decide early and expensive to change once you have customers.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "section",
+   "title": "Internal platforms",
+   "text": "The operational system a business runs on and cannot buy: scheduling, case handling, pricing, inventory, approvals, and whatever else currently lives in a spreadsheet nobody is allowed to touch.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "section",
+   "title": "Customer-facing products",
+   "text": "Portals, applications and self-service journeys where the interface is the product and a support call is a defect.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "section",
+   "title": "APIs and service layers",
+   "text": "Versioned, documented interfaces that other teams and other companies can build against, with the authentication, rate limiting and error contracts written down rather than discovered.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "section",
+   "title": "Integration into systems of record",
+   "text": "CRM, ERP, finance, document stores and the third-party services your product depends on. Most of the risk in a new product lives at these seams.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "section",
+   "title": "Cloud architecture and environments",
+   "text": "Environments, deployment, configuration and the operational shape of the thing, decided as part of the build rather than improvised the week before launch.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "section",
+   "title": "Architecture you can question",
+   "text": "The decisions written down with their reasons, so a future team can tell what was deliberate.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "section",
+   "title": "A test suite",
+   "text": "Automated coverage of the paths that matter, running before a change ships rather than after it breaks.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "section",
+   "title": "A deployment path",
+   "text": "Repeatable releases with a way back. Deploying should be dull.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "section",
+   "title": "A runbook and handover",
+   "text": "So your own team can operate it, whether or not you keep us on to do it.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "section",
+   "title": "Fixed-scope build",
+   "text": "A defined outcome, a fixed price and a date. Best when you know what you want built.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "section",
+   "title": "Product team",
+   "text": "A standing team against a roadmap and a quarterly outcome, not a headcount you manage. Best when the destination will move.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "section",
+   "title": "Support & run",
+   "text": "If you want us to remain involved after delivery, we can provide ongoing support, maintenance and improvement under an agreed support arrangement. One arrangement covers the conventional software and any AI we built into it.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "section",
+   "title": "What makes the product work?",
+   "text": "We do not start from a template. We start from how the business needs to operate, and engineer the product around it. The stages below are an illustration, not a client system - yours would be your own.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "section",
+   "title": "What we build",
+   "text": "Product engineering, and the structural work underneath it that decides whether the product survives its second year.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "faq",
+   "title": "What does Nuveni Technologies mean by custom software?",
+   "text": "A system that does not come off the shelf, plus the integration work that connects it to the systems that do. That covers multi-tenant SaaS products, internal operational platforms, customer-facing applications and the APIs and cloud architecture behind them.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "faq",
+   "title": "Can you start from an existing codebase rather than a blank sheet?",
+   "text": "Yes. Engagements start either from a blank sheet or from an inherited codebase. Where a system already exists, the usual first step is an independent technical assessment and architecture review before committing to further development.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "faq",
+   "title": "What do you hand over at the end of a build?",
+   "text": "A running system, the architecture decisions written down with their reasons, an automated test suite, a repeatable deployment path with a rollback, and a runbook so your own team can operate the product whether or not the support contract continues.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "page",
+   "title": "Custom Software, Web & Mobile",
+   "text": "Bespoke applications, SaaS, web platforms and mobile apps, with the testing, handover and support a release needs.",
+   "path": "/software-engineering/custom-software-web-mobile"
+  },
+  {
+   "kind": "section",
+   "title": "A subscription product",
+   "text": "Tenancy, entitlements, onboarding and the administration surface behind them, decided before the first customers arrive.",
+   "path": "/software-engineering/custom-software-web-mobile",
+   "page": "Custom Software, Web & Mobile"
+  },
+  {
+   "kind": "section",
+   "title": "An internal platform",
+   "text": "Scheduling, case handling, pricing or approvals that the business runs on and cannot buy off the shelf.",
+   "path": "/software-engineering/custom-software-web-mobile",
+   "page": "Custom Software, Web & Mobile"
+  },
+  {
+   "kind": "section",
+   "title": "A customer portal",
+   "text": "Accounts, documents and requests, where a support call is a sign the screen did not finish the job.",
+   "path": "/software-engineering/custom-software-web-mobile",
+   "page": "Custom Software, Web & Mobile"
+  },
+  {
+   "kind": "section",
+   "title": "Booking and scheduling",
+   "text": "Availability, conflicts, cancellations and time zones, built as the product rather than added after the first demo.",
+   "path": "/software-engineering/custom-software-web-mobile",
+   "page": "Custom Software, Web & Mobile"
+  },
+  {
+   "kind": "section",
+   "title": "The surface your team operates",
+   "text": "Admin, reporting and the permissions model, so the platform can be run without calling an engineer for each change.",
+   "path": "/software-engineering/custom-software-web-mobile",
+   "page": "Custom Software, Web & Mobile"
+  },
+  {
+   "kind": "section",
+   "title": "Native when the device matters",
+   "text": "Platform behaviour, camera, biometrics, notifications or background work that a shared codebase would fight.",
+   "path": "/software-engineering/custom-software-web-mobile",
+   "page": "Custom Software, Web & Mobile"
+  },
+  {
+   "kind": "section",
+   "title": "Cross-platform when parity matters",
+   "text": "One codebase across both stores when the product is mostly screens, data and forms.",
+   "path": "/software-engineering/custom-software-web-mobile",
+   "page": "Custom Software, Web & Mobile"
+  },
+  {
+   "kind": "section",
+   "title": "App-store release",
+   "text": "Review requirements, privacy declarations, versioning and a staged rollout to people who cannot be forced to update.",
+   "path": "/software-engineering/custom-software-web-mobile",
+   "page": "Custom Software, Web & Mobile"
+  },
+  {
+   "kind": "page",
+   "title": "Mobile Applications",
+   "text": "Native iOS and Android and cross-platform builds taken through store submission, with maintenance available as a product or part of a wider platform.",
+   "path": "/software-engineering/mobile-applications"
+  },
+  {
+   "kind": "section",
+   "title": "Native iOS and Android",
+   "text": "Where the product depends on platform behaviour, background work, hardware access or interface conventions that a shared codebase will fight rather than use.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "section",
+   "title": "Cross-platform builds",
+   "text": "One codebase across both stores where the product is mostly screens, data and forms, and the saving is real rather than theoretical.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "section",
+   "title": "Offline behaviour and sync",
+   "text": "What the app does on a train, in a basement or on a bad connection, and what happens to the data when the signal comes back.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "section",
+   "title": "Device capability",
+   "text": "Camera, location, biometrics, notifications, background processing and secure local storage, with the permission prompts designed rather than defaulted.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "section",
+   "title": "Store submission and release management",
+   "text": "Review requirements, privacy declarations, staged rollout, versioning and the discipline of shipping to an audience that cannot be forced to update.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "section",
+   "title": "The back end behind the app",
+   "text": "APIs, authentication, push infrastructure and integrations. A mobile app is a client; most of the engineering is usually behind it.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "section",
+   "title": "Choose native when",
+   "text": "The product leans on platform behaviour, hardware, background execution or performance, or the interface has to feel genuinely at home on each platform.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "section",
+   "title": "Choose cross-platform when",
+   "text": "The app is largely screens, data and forms, both platforms need parity, and one team maintaining one codebase is worth more than the last few per cent of native feel.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "section",
+   "title": "Choose neither when",
+   "text": "A responsive web experience would do the job. An app that gets installed once and opened twice is an expensive way to have a website.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "faq",
+   "title": "Do you build native or cross-platform mobile applications?",
+   "text": "Both, and the choice is made per product rather than by house preference. Native suits products that depend on platform behaviour, hardware, background execution or performance. Cross-platform suits products that are largely screens, data and forms where parity across both stores matters more than the last few per cent of native feel.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "faq",
+   "title": "Can mobile be part of a wider platform programme?",
+   "text": "Yes. Mobile can be a standalone product or one client of a wider SaaS or platform programme across iOS, Android and web, with the architecture chosen around the product and its operating requirements rather than around a single device.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "faq",
+   "title": "Do you handle App Store and Google Play submission?",
+   "text": "Yes. Store review requirements, privacy declarations, versioning and staged rollout are part of the build rather than a separate concern handed back to the client, and releases continue under a support arrangement afterwards.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "page",
+   "title": "Modernisation, Cloud & Data",
+   "text": "What to keep, replace or connect, where the system runs, and how information moves so a team can operate it.",
+   "path": "/software-engineering/modernisation-cloud-data"
+  },
+  {
+   "kind": "section",
+   "title": "A stalled or inherited build",
+   "text": "An assessment of the architecture, the code and the delivery risk before more money goes into it.",
+   "path": "/software-engineering/modernisation-cloud-data",
+   "page": "Modernisation, Cloud & Data"
+  },
+  {
+   "kind": "section",
+   "title": "Replacement while the current system stays live",
+   "text": "Capabilities move across one at a time, and each step is one you can stop at.",
+   "path": "/software-engineering/modernisation-cloud-data",
+   "page": "Modernisation, Cloud & Data"
+  },
+  {
+   "kind": "section",
+   "title": "A migration you can check",
+   "text": "Mapping and a comparison against the source before anything is cut over, so a loss is found rather than assumed away.",
+   "path": "/software-engineering/modernisation-cloud-data",
+   "page": "Modernisation, Cloud & Data"
+  },
+  {
+   "kind": "section",
+   "title": "A release path the team can run",
+   "text": "Development, staging and production defined so an environment can be recreated, with a rollback that has been tried.",
+   "path": "/software-engineering/modernisation-cloud-data",
+   "page": "Modernisation, Cloud & Data"
+  },
+  {
+   "kind": "section",
+   "title": "Information that moves on its own",
+   "text": "A pipeline from the system that creates a record to the one that uses it, with a visible failure when a load does nothing.",
+   "path": "/software-engineering/modernisation-cloud-data",
+   "page": "Modernisation, Cloud & Data"
+  },
+  {
+   "kind": "section",
+   "title": "A figure you can trace",
+   "text": "Integration into CRM, ERP or finance, with a record of which source a number came from.",
+   "path": "/software-engineering/modernisation-cloud-data",
+   "page": "Modernisation, Cloud & Data"
+  },
+  {
+   "kind": "page",
+   "title": "Modernisation & Integration",
+   "text": "Architecture and code review, incremental legacy replacement, API and integration layers, data migration and independent assessment of stalled builds.",
+   "path": "/software-engineering/modernisation-integration"
+  },
+  {
+   "kind": "section",
+   "title": "Independent technical assessment",
+   "text": "A written view of what you have: architecture, code health, security posture, dependency age, delivery risk and what it would cost to continue. Bought on its own, before anyone commits to a direction.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "section",
+   "title": "Architecture and code review",
+   "text": "Where the system is actually failing, as distinct from where it is merely unfashionable. Those are different lists and only one of them is worth funding.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "section",
+   "title": "Incremental replacement",
+   "text": "Route by route and capability by capability, with the old system live throughout. Slower on paper than a rewrite, and considerably more likely to arrive.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "section",
+   "title": "API and integration layers",
+   "text": "A deliberate seam between the systems you keep and the ones you replace, so the next change does not require the same excavation.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "section",
+   "title": "Data migration",
+   "text": "Mapping, cleansing, reconciliation and the cutover plan, including how you prove afterwards that nothing was lost.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "section",
+   "title": "Cloud migration and re-platforming",
+   "text": "Moving the estate without treating the move as a rewrite, then addressing the parts that genuinely need rebuilding once it is stable.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "section",
+   "title": "The rewrite is the risky option",
+   "text": "A full rewrite spends its first year rebuilding functionality you already have, against a moving target, with no route back.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "section",
+   "title": "Legacy is where AI helps least",
+   "text": "Published evidence puts coding-assistant gains far lower on complex existing code than on greenfield work, which is precisely why this stays careful human engineering.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "section",
+   "title": "The seams carry the risk",
+   "text": "Most modernisation failures happen at the boundary between old and new, not inside either one.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "section",
+   "title": "Reversibility is the feature",
+   "text": "Every step should be one you can stop at without leaving the business half-migrated.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "section",
+   "title": "What we do",
+   "text": "From an assessment you can buy on its own, through to a replacement programme that keeps the business running while it happens.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "faq",
+   "title": "Can you take over an existing or stalled build?",
+   "text": "Yes. The usual starting point is an independent technical assessment covering architecture, code health, security posture and delivery risk, together with a recovery plan and a cost of continuing, before anyone commits to further development.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "faq",
+   "title": "Should a legacy system be rewritten or modernised in place?",
+   "text": "Modernised in place, in most cases. A full rewrite spends its first year rebuilding functionality that already exists, against a moving target, with no route back. Incremental replacement keeps the current system live while capabilities move across one at a time, and every step is one you can stop at.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "faq",
+   "title": "Does AI make legacy modernisation cheaper?",
+   "text": "Much less than it makes greenfield work cheaper. Published evidence puts coding-assistant gains substantially lower on complex existing code, so a modernisation programme should not be priced as though a tool will absorb the difficulty. We quote on what the estate actually is.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "page",
+   "title": "Software engineering",
+   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "path": "/software-engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Web platforms",
+   "text": "Customer portals, workflow systems, and the APIs behind them.",
+   "path": "/software-engineering",
+   "page": "Software engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Mobile applications",
+   "text": "Native and cross-platform apps taken through store submission.",
+   "path": "/software-engineering",
+   "page": "Software engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Custom software / SaaS",
+   "text": "Bespoke products and SaaS built around the way the business works.",
+   "path": "/software-engineering",
+   "page": "Software engineering"
+  },
+  {
+   "kind": "section",
+   "title": "API / system integrations",
+   "text": "Connect the tools, data, and systems the team already relies on.",
+   "path": "/software-engineering",
+   "page": "Software engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Testing and handover support",
+   "text": "Tests, a release path, and a documented handover before launch.",
+   "path": "/software-engineering",
+   "page": "Software engineering"
+  },
+  {
+   "kind": "page",
+   "title": "Web Platforms",
+   "text": "Customer portals, marketplaces, booking and workflow systems, internal tools, and the APIs and infrastructure behind them, built to carry a business.",
+   "path": "/software-engineering/web-platforms"
+  },
+  {
+   "kind": "section",
+   "title": "Customer portals",
+   "text": "Accounts, documents, requests, statements and self-service. The measure of a good one is the support calls it removes, not the screens it contains.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "section",
+   "title": "Marketplaces and multi-sided platforms",
+   "text": "Supply, demand, matching, transactions and the reputation and safety mechanics between them, including the moderation and dispute paths nobody demonstrates.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "section",
+   "title": "Booking and scheduling systems",
+   "text": "Availability, capacity, conflicts, cancellations and time zones. Deceptively hard, and unforgiving when it is wrong.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "section",
+   "title": "Workflow and case management",
+   "text": "Queues, states, ownership, SLAs and audit history for the processes a business actually runs on.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "section",
+   "title": "Internal tools",
+   "text": "The admin, operations and reporting surfaces that decide whether your own team can run the platform without calling an engineer.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "section",
+   "title": "The APIs and infrastructure behind them",
+   "text": "Service interfaces, background processing, storage, search, caching and environments. The front end is the visible tenth of a platform.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "section",
+   "title": "Accessibility as a build requirement",
+   "text": "Keyboard operation, focus order, contrast and semantics designed in and tested, rather than remediated after a complaint.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "section",
+   "title": "Performance budgets",
+   "text": "Agreed page and interaction targets that a release is measured against, so speed is a specification rather than an opinion.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "section",
+   "title": "Authentication and permissions",
+   "text": "Roles, entitlements and session handling modelled before the features that depend on them, not retrofitted around them.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "section",
+   "title": "Observability from day one",
+   "text": "Logs, traces and alerts on the paths that carry revenue, so a failure is something you detect rather than something a customer reports.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "section",
+   "title": "How does the platform connect?",
+   "text": "A platform is not a set of pages. Someone does one thing on it, and several systems have to agree before they get an answer. These are illustrative capabilities - not every platform needs all of them.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "section",
+   "title": "Four things that are not features",
+   "text": "They never appear on a requirements list and they decide whether the platform is usable, defensible and operable a year after launch.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "faq",
+   "title": "What counts as a web platform rather than a website?",
+   "text": "A website presents information. A platform carries a process: accounts, permissions, transactions, workflow states, integrations and an administrative surface your own team operates. Portals, marketplaces, booking systems, case-management systems and internal tools are all platforms in that sense.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "faq",
+   "title": "Is accessibility included or charged separately?",
+   "text": "It is a build requirement, not an extra line. Keyboard operation, focus order, contrast and semantics are designed in and tested during the build, because retrofitting them into a finished interface costs considerably more than doing them once.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "faq",
+   "title": "Do you rebuild an existing platform or extend it?",
+   "text": "Either, and the decision should follow an assessment rather than a preference. Where an existing platform is sound, incremental replacement of the parts that are failing is usually cheaper and less risky than a full rebuild. Where it is not, we will say so and explain why.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "page",
+   "title": "Terms",
+   "text": "Terms governing use of the Nuveni Technologies website.",
+   "path": "/terms"
+  },
+  {
+   "kind": "faq",
+   "title": "what does nuveni do",
+   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "path": "/ai-and-automation",
+   "page": "AI & Automation"
+  },
+  {
+   "kind": "faq",
+   "title": "what do you do",
+   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "path": "/ai-and-automation",
+   "page": "AI & Automation"
+  },
+  {
+   "kind": "faq",
+   "title": "what services do you offer",
+   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "path": "/ai-and-automation",
+   "page": "AI & Automation"
+  },
+  {
+   "kind": "faq",
+   "title": "tell me about your company",
+   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "path": "/ai-and-automation",
+   "page": "AI & Automation"
+  },
+  {
+   "kind": "faq",
+   "title": "what kind of company is nuveni",
+   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "path": "/ai-and-automation",
+   "page": "AI & Automation"
+  },
+  {
+   "kind": "faq",
+   "title": "what can you help me with",
+   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "path": "/ai-and-automation",
+   "page": "AI & Automation"
+  },
+  {
+   "kind": "faq",
+   "title": "who are you",
+   "text": "Nuveni Technologies is a UK software engineering and automation company built to solve real operational problems.",
+   "path": "/about",
+   "page": "About"
+  },
+  {
+   "kind": "faq",
+   "title": "tell me about nuveni technologies",
+   "text": "Nuveni Technologies is a UK software engineering and automation company built to solve real operational problems.",
+   "path": "/about",
+   "page": "About"
+  },
+  {
+   "kind": "faq",
+   "title": "where is nuveni based",
+   "text": "Nuveni Technologies is a UK software engineering and automation company built to solve real operational problems.",
+   "path": "/about",
+   "page": "About"
+  },
+  {
+   "kind": "faq",
+   "title": "about the company",
+   "text": "Nuveni Technologies is a UK software engineering and automation company built to solve real operational problems.",
+   "path": "/about",
+   "page": "About"
+  },
+  {
+   "kind": "faq",
+   "title": "do you make ai agents",
+   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "path": "/ai-and-automation/agentic-ai-multi-agent",
+   "page": "AI Agents & Multi-Agent Systems"
+  },
+  {
+   "kind": "faq",
+   "title": "can you build an ai agent for us",
+   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "path": "/ai-and-automation/agentic-ai-multi-agent",
+   "page": "AI Agents & Multi-Agent Systems"
+  },
+  {
+   "kind": "faq",
+   "title": "agentic workflows",
+   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "path": "/ai-and-automation/agentic-ai-multi-agent",
+   "page": "AI Agents & Multi-Agent Systems"
+  },
+  {
+   "kind": "faq",
+   "title": "can you build autonomous agents",
+   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "path": "/ai-and-automation/agentic-ai-multi-agent",
+   "page": "AI Agents & Multi-Agent Systems"
+  },
+  {
+   "kind": "faq",
+   "title": "can you add ai to our app",
+   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "path": "/software-engineering",
+   "page": "Software engineering"
+  },
+  {
+   "kind": "faq",
+   "title": "integrate ai into our product",
+   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "path": "/software-engineering",
+   "page": "Software engineering"
+  },
+  {
+   "kind": "faq",
+   "title": "add ai features to existing software",
+   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "path": "/software-engineering",
+   "page": "Software engineering"
+  },
+  {
+   "kind": "faq",
+   "title": "put ai into our system",
+   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "path": "/software-engineering",
+   "page": "Software engineering"
+  },
+  {
+   "kind": "faq",
+   "title": "our project is stuck can you help",
+   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "path": "/software-engineering",
+   "page": "Software engineering"
+  },
+  {
+   "kind": "faq",
+   "title": "can you rescue our project",
+   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "path": "/software-engineering",
+   "page": "Software engineering"
+  },
+  {
+   "kind": "faq",
+   "title": "our developer left can you continue",
+   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "path": "/software-engineering",
+   "page": "Software engineering"
+  },
+  {
+   "kind": "faq",
+   "title": "take over our codebase",
+   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "path": "/software-engineering",
+   "page": "Software engineering"
+  },
+  {
+   "kind": "faq",
+   "title": "finish a half built app",
+   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "path": "/software-engineering",
+   "page": "Software engineering"
+  },
+  {
+   "kind": "faq",
+   "title": "do you provide support after launch",
+   "text": "Optional ongoing support for live software, AI workflows and agents. We investigate issues, check AI quality after changes and plan improvements. Your team can run the system, or ask us to. Coverage, support hours and response arrangements are agreed before support begins.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "faq",
+   "title": "maintenance after go live",
+   "text": "Optional ongoing support for live software, AI workflows and agents. We investigate issues, check AI quality after changes and plan improvements. Your team can run the system, or ask us to. Coverage, support hours and response arrangements are agreed before support begins.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "faq",
+   "title": "who looks after it once it is live",
+   "text": "Optional ongoing support for live software, AI workflows and agents. We investigate issues, check AI quality after changes and plan improvements. Your team can run the system, or ask us to. Coverage, support hours and response arrangements are agreed before support begins.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "faq",
+   "title": "post launch support",
+   "text": "Optional ongoing support for live software, AI workflows and agents. We investigate issues, check AI quality after changes and plan improvements. Your team can run the system, or ask us to. Coverage, support hours and response arrangements are agreed before support begins.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "faq",
+   "title": "can you build a chatbot",
+   "text": "Usually what is wanted is not a chatbot in the 2017 sense but an assistant that answers from your own documents, records and policies, respects who is allowed to see what, and cites the passage it answered from. That is retrieval work rather than conversation design, and it is what this page describes. Where the need genuinely is a scripted flow over a handful of known questions, a simpler tool is cheaper and we will say so rather than build a model into it.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "faq",
+   "title": "ai chatbot for our website",
+   "text": "Usually what is wanted is not a chatbot in the 2017 sense but an assistant that answers from your own documents, records and policies, respects who is allowed to see what, and cites the passage it answered from. That is retrieval work rather than conversation design, and it is what this page describes. Where the need genuinely is a scripted flow over a handful of known questions, a simpler tool is cheaper and we will say so rather than build a model into it.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "faq",
+   "title": "customer service bot",
+   "text": "Usually what is wanted is not a chatbot in the 2017 sense but an assistant that answers from your own documents, records and policies, respects who is allowed to see what, and cites the passage it answered from. That is retrieval work rather than conversation design, and it is what this page describes. Where the need genuinely is a scripted flow over a handful of known questions, a simpler tool is cheaper and we will say so rather than build a model into it.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "faq",
+   "title": "build an ai assistant like you",
+   "text": "Usually what is wanted is not a chatbot in the 2017 sense but an assistant that answers from your own documents, records and policies, respects who is allowed to see what, and cites the passage it answered from. That is retrieval work rather than conversation design, and it is what this page describes. Where the need genuinely is a scripted flow over a handful of known questions, a simpler tool is cheaper and we will say so rather than build a model into it.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "faq",
+   "title": "what is rag",
+   "text": "Retrieval-augmented generation means the model answers from passages retrieved out of your own content at the time of the question, rather than from what it absorbed in training. It is the right approach when answers must reflect current, organisation-specific material and must be checkable against a source, which covers most enterprise knowledge use cases.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "faq",
+   "title": "retrieval augmented generation",
+   "text": "Retrieval-augmented generation means the model answers from passages retrieved out of your own content at the time of the question, rather than from what it absorbed in training. It is the right approach when answers must reflect current, organisation-specific material and must be checkable against a source, which covers most enterprise knowledge use cases.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "faq",
+   "title": "ai that answers from our documents",
+   "text": "Retrieval-augmented generation means the model answers from passages retrieved out of your own content at the time of the question, rather than from what it absorbed in training. It is the right approach when answers must reflect current, organisation-specific material and must be checkable against a source, which covers most enterprise knowledge use cases.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "faq",
+   "title": "chat with our documents",
+   "text": "Retrieval-augmented generation means the model answers from passages retrieved out of your own content at the time of the question, rather than from what it absorbed in training. It is the right approach when answers must reflect current, organisation-specific material and must be checkable against a source, which covers most enterprise knowledge use cases.",
+   "path": "/ai-and-automation/llm-integration-rag",
+   "page": "LLM Integration & RAG"
+  },
+  {
+   "kind": "faq",
+   "title": "what is a multi agent system",
+   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "path": "/ai-and-automation/agentic-ai-multi-agent",
+   "page": "AI Agents & Multi-Agent Systems"
+  },
+  {
+   "kind": "faq",
+   "title": "multiple ai agents working together",
+   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "path": "/ai-and-automation/agentic-ai-multi-agent",
+   "page": "AI Agents & Multi-Agent Systems"
+  },
+  {
+   "kind": "faq",
+   "title": "explain multi agent ai",
+   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "path": "/ai-and-automation/agentic-ai-multi-agent",
+   "page": "AI Agents & Multi-Agent Systems"
+  },
+  {
+   "kind": "faq",
+   "title": "how do you keep ai agents safe",
+   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "path": "/ai-and-automation/agentic-ai-multi-agent",
+   "page": "AI Agents & Multi-Agent Systems"
+  },
+  {
+   "kind": "faq",
+   "title": "stop ai doing something wrong",
+   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "path": "/ai-and-automation/agentic-ai-multi-agent",
+   "page": "AI Agents & Multi-Agent Systems"
+  },
+  {
+   "kind": "faq",
+   "title": "ai guardrails",
+   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "path": "/ai-and-automation/agentic-ai-multi-agent",
+   "page": "AI Agents & Multi-Agent Systems"
+  },
+  {
+   "kind": "faq",
+   "title": "how do you control an ai agent",
+   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "path": "/ai-and-automation/agentic-ai-multi-agent",
+   "page": "AI Agents & Multi-Agent Systems"
+  },
+  {
+   "kind": "faq",
+   "title": "what can we automate",
+   "text": "Connect your systems so your team can see what needs attention and act with the right information. We build workflows that use AI where it helps and keep important decisions with your team.",
+   "path": "/ai-and-automation/workflow-automation",
+   "page": "Workflow Automation"
+  },
+  {
+   "kind": "faq",
+   "title": "which processes should we automate",
+   "text": "Connect your systems so your team can see what needs attention and act with the right information. We build workflows that use AI where it helps and keep important decisions with your team.",
+   "path": "/ai-and-automation/workflow-automation",
+   "page": "Workflow Automation"
+  },
+  {
+   "kind": "faq",
+   "title": "automation ideas for our business",
+   "text": "Connect your systems so your team can see what needs attention and act with the right information. We build workflows that use AI where it helps and keep important decisions with your team.",
+   "path": "/ai-and-automation/workflow-automation",
+   "page": "Workflow Automation"
+  },
+  {
+   "kind": "faq",
+   "title": "what tasks can be automated",
+   "text": "Connect your systems so your team can see what needs attention and act with the right information. We build workflows that use AI where it helps and keep important decisions with your team.",
+   "path": "/ai-and-automation/workflow-automation",
+   "page": "Workflow Automation"
+  },
+  {
+   "kind": "faq",
+   "title": "do we need ai for automation",
+   "text": "Connect your systems so your team can see what needs attention and act with the right information. We build workflows that use AI where it helps and keep important decisions with your team.",
+   "path": "/ai-and-automation/workflow-automation",
+   "page": "Workflow Automation"
+  },
+  {
+   "kind": "faq",
+   "title": "automation without ai",
+   "text": "Connect your systems so your team can see what needs attention and act with the right information. We build workflows that use AI where it helps and keep important decisions with your team.",
+   "path": "/ai-and-automation/workflow-automation",
+   "page": "Workflow Automation"
+  },
+  {
+   "kind": "faq",
+   "title": "is ai necessary to automate",
+   "text": "Connect your systems so your team can see what needs attention and act with the right information. We build workflows that use AI where it helps and keep important decisions with your team.",
+   "path": "/ai-and-automation/workflow-automation",
+   "page": "Workflow Automation"
+  },
+  {
+   "kind": "faq",
+   "title": "how do you measure ai success",
+   "text": "At the start. Evaluation designed in from day one is what makes an acceptance threshold enforceable and a support-and-run contract possible. Evaluation bolted on after an incident can only tell you what is happening now, not what changed.",
+   "path": "/ai-and-automation/evaluation-and-observability",
+   "page": "AI Evaluation & Observability"
+  },
+  {
+   "kind": "faq",
+   "title": "how do you test ai",
+   "text": "At the start. Evaluation designed in from day one is what makes an acceptance threshold enforceable and a support-and-run contract possible. Evaluation bolted on after an incident can only tell you what is happening now, not what changed.",
+   "path": "/ai-and-automation/evaluation-and-observability",
+   "page": "AI Evaluation & Observability"
+  },
+  {
+   "kind": "faq",
+   "title": "how do you know the ai works",
+   "text": "At the start. Evaluation designed in from day one is what makes an acceptance threshold enforceable and a support-and-run contract possible. Evaluation bolted on after an incident can only tell you what is happening now, not what changed.",
+   "path": "/ai-and-automation/evaluation-and-observability",
+   "page": "AI Evaluation & Observability"
+  },
+  {
+   "kind": "faq",
+   "title": "ai evaluation",
+   "text": "At the start. Evaluation designed in from day one is what makes an acceptance threshold enforceable and a support-and-run contract possible. Evaluation bolted on after an incident can only tell you what is happening now, not what changed.",
+   "path": "/ai-and-automation/evaluation-and-observability",
+   "page": "AI Evaluation & Observability"
+  },
+  {
+   "kind": "faq",
+   "title": "document extraction",
+   "text": "Document extraction, classification and routing, sentiment and theme analysis, speech to text with diarisation and summarisation, image and video intelligence, and multilingual handling. The qualifier that matters is whether the use case supports it: the task has to be defined tightly enough that a consistent correct answer exists.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "faq",
+   "title": "ocr and ai",
+   "text": "Document extraction, classification and routing, sentiment and theme analysis, speech to text with diarisation and summarisation, image and video intelligence, and multilingual handling. The qualifier that matters is whether the use case supports it: the task has to be defined tightly enough that a consistent correct answer exists.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "faq",
+   "title": "speech to text",
+   "text": "Document extraction, classification and routing, sentiment and theme analysis, speech to text with diarisation and summarisation, image and video intelligence, and multilingual handling. The qualifier that matters is whether the use case supports it: the task has to be defined tightly enough that a consistent correct answer exists.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "faq",
+   "title": "image recognition",
+   "text": "Document extraction, classification and routing, sentiment and theme analysis, speech to text with diarisation and summarisation, image and video intelligence, and multilingual handling. The qualifier that matters is whether the use case supports it: the task has to be defined tightly enough that a consistent correct answer exists.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "faq",
+   "title": "computer vision projects",
+   "text": "Document extraction, classification and routing, sentiment and theme analysis, speech to text with diarisation and summarisation, image and video intelligence, and multilingual handling. The qualifier that matters is whether the use case supports it: the task has to be defined tightly enough that a consistent correct answer exists.",
+   "path": "/ai-and-automation/language-speech-vision",
+   "page": "NLP, Speech & Vision"
+  },
+  {
+   "kind": "faq",
+   "title": "how do we start with ai",
+   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "path": "/ai-and-automation",
+   "page": "AI & Automation"
+  },
+  {
+   "kind": "faq",
+   "title": "first step for an ai project",
+   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "path": "/ai-and-automation",
+   "page": "AI & Automation"
+  },
+  {
+   "kind": "faq",
+   "title": "ai discovery workshop",
+   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "path": "/ai-and-automation",
+   "page": "AI & Automation"
+  },
+  {
+   "kind": "faq",
+   "title": "how do you work",
+   "text": "We help you decide what to build, review working software with you as it takes shape, and test it before launch.",
+   "path": "/how-we-work",
+   "page": "How we work"
+  },
+  {
+   "kind": "faq",
+   "title": "how does a project start",
+   "text": "We help you decide what to build, review working software with you as it takes shape, and test it before launch.",
+   "path": "/how-we-work",
+   "page": "How we work"
+  },
+  {
+   "kind": "faq",
+   "title": "do you build mobile apps",
+   "text": "Both, and the choice is made per product rather than by house preference. Native suits products that depend on platform behaviour, hardware, background execution or performance. Cross-platform suits products that are largely screens, data and forms where parity across both stores matters more than the last few per cent of native feel.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "faq",
+   "title": "ios and android app",
+   "text": "Both, and the choice is made per product rather than by house preference. Native suits products that depend on platform behaviour, hardware, background execution or performance. Cross-platform suits products that are largely screens, data and forms where parity across both stores matters more than the last few per cent of native feel.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "faq",
+   "title": "flutter or react native",
+   "text": "Both, and the choice is made per product rather than by house preference. Native suits products that depend on platform behaviour, hardware, background execution or performance. Cross-platform suits products that are largely screens, data and forms where parity across both stores matters more than the last few per cent of native feel.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "faq",
+   "title": "native app or cross platform",
+   "text": "Both, and the choice is made per product rather than by house preference. Native suits products that depend on platform behaviour, hardware, background execution or performance. Cross-platform suits products that are largely screens, data and forms where parity across both stores matters more than the last few per cent of native feel.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "faq",
+   "title": "can you publish our app to the app store",
+   "text": "Yes. Store review requirements, privacy declarations, versioning and staged rollout are part of the build rather than a separate concern handed back to the client, and releases continue under a support arrangement afterwards.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "faq",
+   "title": "google play submission",
+   "text": "Yes. Store review requirements, privacy declarations, versioning and staged rollout are part of the build rather than a separate concern handed back to the client, and releases continue under a support arrangement afterwards.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "faq",
+   "title": "app store release",
+   "text": "Yes. Store review requirements, privacy declarations, versioning and staged rollout are part of the build rather than a separate concern handed back to the client, and releases continue under a support arrangement afterwards.",
+   "path": "/software-engineering/mobile-applications",
+   "page": "Mobile Applications"
+  },
+  {
+   "kind": "faq",
+   "title": "do you build saas",
+   "text": "A system that does not come off the shelf, plus the integration work that connects it to the systems that do. That covers multi-tenant SaaS products, internal operational platforms, customer-facing applications and the APIs and cloud architecture behind them.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "faq",
+   "title": "custom software development",
+   "text": "A system that does not come off the shelf, plus the integration work that connects it to the systems that do. That covers multi-tenant SaaS products, internal operational platforms, customer-facing applications and the APIs and cloud architecture behind them.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "faq",
+   "title": "bespoke software",
+   "text": "A system that does not come off the shelf, plus the integration work that connects it to the systems that do. That covers multi-tenant SaaS products, internal operational platforms, customer-facing applications and the APIs and cloud architecture behind them.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "faq",
+   "title": "build a software product",
+   "text": "A system that does not come off the shelf, plus the integration work that connects it to the systems that do. That covers multi-tenant SaaS products, internal operational platforms, customer-facing applications and the APIs and cloud architecture behind them.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "faq",
+   "title": "do we own the code",
+   "text": "A running system, the architecture decisions written down with their reasons, an automated test suite, a repeatable deployment path with a rollback, and a runbook so your own team can operate the product whether or not the support contract continues.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "faq",
+   "title": "what do we get at the end",
+   "text": "A running system, the architecture decisions written down with their reasons, an automated test suite, a repeatable deployment path with a rollback, and a runbook so your own team can operate the product whether or not the support contract continues.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "faq",
+   "title": "handover at the end of the project",
+   "text": "A running system, the architecture decisions written down with their reasons, an automated test suite, a repeatable deployment path with a rollback, and a runbook so your own team can operate the product whether or not the support contract continues.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "faq",
+   "title": "source code ownership",
+   "text": "A running system, the architecture decisions written down with their reasons, an automated test suite, a repeatable deployment path with a rollback, and a runbook so your own team can operate the product whether or not the support contract continues.",
+   "path": "/software-engineering/custom-software-saas",
+   "page": "Custom Software & SaaS"
+  },
+  {
+   "kind": "faq",
+   "title": "website or web platform",
+   "text": "A website presents information. A platform carries a process: accounts, permissions, transactions, workflow states, integrations and an administrative surface your own team operates. Portals, marketplaces, booking systems, case-management systems and internal tools are all platforms in that sense.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "faq",
+   "title": "do you build websites",
+   "text": "A website presents information. A platform carries a process: accounts, permissions, transactions, workflow states, integrations and an administrative surface your own team operates. Portals, marketplaces, booking systems, case-management systems and internal tools are all platforms in that sense.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "faq",
+   "title": "marketplace platform",
+   "text": "A website presents information. A platform carries a process: accounts, permissions, transactions, workflow states, integrations and an administrative surface your own team operates. Portals, marketplaces, booking systems, case-management systems and internal tools are all platforms in that sense.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "faq",
+   "title": "web portal development",
+   "text": "A website presents information. A platform carries a process: accounts, permissions, transactions, workflow states, integrations and an administrative surface your own team operates. Portals, marketplaces, booking systems, case-management systems and internal tools are all platforms in that sense.",
+   "path": "/software-engineering/web-platforms",
+   "page": "Web Platforms"
+  },
+  {
+   "kind": "faq",
+   "title": "should we rewrite our old system",
+   "text": "Modernised in place, in most cases. A full rewrite spends its first year rebuilding functionality that already exists, against a moving target, with no route back. Incremental replacement keeps the current system live while capabilities move across one at a time, and every step is one you can stop at.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "faq",
+   "title": "legacy software upgrade",
+   "text": "Modernised in place, in most cases. A full rewrite spends its first year rebuilding functionality that already exists, against a moving target, with no route back. Incremental replacement keeps the current system live while capabilities move across one at a time, and every step is one you can stop at.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "faq",
+   "title": "modernise old software",
+   "text": "Modernised in place, in most cases. A full rewrite spends its first year rebuilding functionality that already exists, against a moving target, with no route back. Incremental replacement keeps the current system live while capabilities move across one at a time, and every step is one you can stop at.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "faq",
+   "title": "replace our legacy system",
+   "text": "Modernised in place, in most cases. A full rewrite spends its first year rebuilding functionality that already exists, against a moving target, with no route back. Incremental replacement keeps the current system live while capabilities move across one at a time, and every step is one you can stop at.",
+   "path": "/software-engineering/modernisation-integration",
+   "page": "Modernisation & Integration"
+  },
+  {
+   "kind": "faq",
+   "title": "do you work with aws",
+   "text": "AWS, Azure and Google Cloud, with Kubernetes where the workload justifies it. The platform is usually a constraint set by the client rather than a preference we impose, and the architecture is designed around the product and its operating requirements either way.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "faq",
+   "title": "azure or google cloud",
+   "text": "AWS, Azure and Google Cloud, with Kubernetes where the workload justifies it. The platform is usually a constraint set by the client rather than a preference we impose, and the architecture is designed around the product and its operating requirements either way.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "faq",
+   "title": "cloud migration",
+   "text": "AWS, Azure and Google Cloud, with Kubernetes where the workload justifies it. The platform is usually a constraint set by the client rather than a preference we impose, and the architecture is designed around the product and its operating requirements either way.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "faq",
+   "title": "which cloud do you use",
+   "text": "AWS, Azure and Google Cloud, with Kubernetes where the workload justifies it. The platform is usually a constraint set by the client rather than a preference we impose, and the architecture is designed around the product and its operating requirements either way.",
+   "path": "/software-engineering/cloud-data-engineering",
+   "page": "Cloud & Data Engineering"
+  },
+  {
+   "kind": "faq",
+   "title": "can you support our existing software",
+   "text": "Optional ongoing support for live software, AI workflows and agents. We investigate issues, check AI quality after changes and plan improvements. Your team can run the system, or ask us to. Coverage, support hours and response arrangements are agreed before support begins.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "faq",
+   "title": "maintain an app built by someone else",
+   "text": "Optional ongoing support for live software, AI workflows and agents. We investigate issues, check AI quality after changes and plan improvements. Your team can run the system, or ask us to. Coverage, support hours and response arrangements are agreed before support begins.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "faq",
+   "title": "support for a system you did not build",
+   "text": "Optional ongoing support for live software, AI workflows and agents. We investigate issues, check AI quality after changes and plan improvements. Your team can run the system, or ask us to. Coverage, support hours and response arrangements are agreed before support begins.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "faq",
+   "title": "what is included in support",
+   "text": "Optional ongoing support for live software, AI workflows and agents. We investigate issues, check AI quality after changes and plan improvements. Your team can run the system, or ask us to. Coverage, support hours and response arrangements are agreed before support begins.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "faq",
+   "title": "support package",
+   "text": "Optional ongoing support for live software, AI workflows and agents. We investigate issues, check AI quality after changes and plan improvements. Your team can run the system, or ask us to. Coverage, support hours and response arrangements are agreed before support begins.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "faq",
+   "title": "maintenance contract",
+   "text": "Optional ongoing support for live software, AI workflows and agents. We investigate issues, check AI quality after changes and plan improvements. Your team can run the system, or ask us to. Coverage, support hours and response arrangements are agreed before support begins.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "faq",
+   "title": "what if our system goes down",
+   "text": "Optional ongoing support for live software, AI workflows and agents. We investigate issues, check AI quality after changes and plan improvements. Your team can run the system, or ask us to. Coverage, support hours and response arrangements are agreed before support begins.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "faq",
+   "title": "emergency support",
+   "text": "Optional ongoing support for live software, AI workflows and agents. We investigate issues, check AI quality after changes and plan improvements. Your team can run the system, or ask us to. Coverage, support hours and response arrangements are agreed before support begins.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "faq",
+   "title": "urgent bug fix",
+   "text": "Optional ongoing support for live software, AI workflows and agents. We investigate issues, check AI quality after changes and plan improvements. Your team can run the system, or ask us to. Coverage, support hours and response arrangements are agreed before support begins.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "faq",
+   "title": "production outage",
+   "text": "Optional ongoing support for live software, AI workflows and agents. We investigate issues, check AI quality after changes and plan improvements. Your team can run the system, or ask us to. Coverage, support hours and response arrangements are agreed before support begins.",
+   "path": "/security-and-support",
+   "page": "Security & Support"
+  },
+  {
+   "kind": "faq",
+   "title": "what is live",
+   "text": "We help you decide what to build, review working software with you as it takes shape, and test it before launch.",
+   "path": "/how-we-work",
+   "page": "How we work"
+  },
+  {
+   "kind": "faq",
+   "title": "your delivery method",
+   "text": "We help you decide what to build, review working software with you as it takes shape, and test it before launch.",
+   "path": "/how-we-work",
+   "page": "How we work"
+  },
+  {
+   "kind": "faq",
+   "title": "how do you deliver ai projects",
+   "text": "We help you decide what to build, review working software with you as it takes shape, and test it before launch.",
+   "path": "/how-we-work",
+   "page": "How we work"
+  },
+  {
+   "kind": "faq",
+   "title": "security questionnaire",
+   "text": "Send us the questionnaire and we will complete it. Data handling, AI governance, incident response, control detail and certificate evidence go direct to your reviewer rather than being published on this site. Tell us what your review needs and who it should go to, and we will send what we can evidence.",
+   "path": "/contact",
+   "page": "Discuss a project"
+  },
+  {
+   "kind": "faq",
+   "title": "vendor security assessment",
+   "text": "Send us the questionnaire and we will complete it. Data handling, AI governance, incident response, control detail and certificate evidence go direct to your reviewer rather than being published on this site. Tell us what your review needs and who it should go to, and we will send what we can evidence.",
+   "path": "/contact",
+   "page": "Discuss a project"
+  },
+  {
+   "kind": "faq",
+   "title": "information security answers",
+   "text": "Send us the questionnaire and we will complete it. Data handling, AI governance, incident response, control detail and certificate evidence go direct to your reviewer rather than being published on this site. Tell us what your review needs and who it should go to, and we will send what we can evidence.",
+   "path": "/contact",
+   "page": "Discuss a project"
+  },
+  {
+   "kind": "faq",
+   "title": "show me your work",
+   "text": "Live systems are demonstrated privately to protect operational data. Request a private demo of workflow automation, AI agents, web platforms, or internal tools.",
+   "path": "/our-work",
+   "page": "Our work"
+  },
+  {
+   "kind": "faq",
+   "title": "portfolio",
+   "text": "Live systems are demonstrated privately to protect operational data. Request a private demo of workflow automation, AI agents, web platforms, or internal tools.",
+   "path": "/our-work",
+   "page": "Our work"
+  },
+  {
+   "kind": "faq",
+   "title": "examples of projects",
+   "text": "Live systems are demonstrated privately to protect operational data. Request a private demo of workflow automation, AI agents, web platforms, or internal tools.",
+   "path": "/our-work",
+   "page": "Our work"
+  },
+  {
+   "kind": "faq",
+   "title": "private demo",
+   "text": "Live systems are demonstrated privately to protect operational data. Request a private demo of workflow automation, AI agents, web platforms, or internal tools.",
+   "path": "/our-work",
+   "page": "Our work"
+  }
+ ]
+}

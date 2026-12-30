@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 158 162" role="img" aria-label="Nuveni">
+  <title>Nuveni</title>
+  <path fill="#FCFCFB" fill-rule="evenodd" d="M5 156 L5 81 C5 35 37 5 79 5 C121 5 153 35 153 81 L153 156 L133 156 L133 81 C133 47 111 25 79 25 C47 25 25 47 25 81 L25 156 Z"/>
+  <path fill="#52B788" d="M40 156 C35 130 56 107 83 85 C101 70 108 58 105 45 C101.096 28.081 97.000 17.083 91.779 2.451 L94.510 1.476 C99.731 16.109 106.119 28.663 112 45 C121 70 104 89 91 105 C73 125 68 140 72 156 Z"/>
+</svg>

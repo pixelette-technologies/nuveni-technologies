@@ -1,0 +1,362 @@
+/* How we work. Shared process page. Tokens come from globals.css. */
+
+.hww-hero {
+  padding: 72px 0 40px;
+}
+
+.hww-hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: 40px 48px;
+  align-items: center;
+}
+
+.hww-hero .h1 {
+  margin-top: 14px;
+  max-width: 12ch;
+}
+
+.hww-hero .lead {
+  margin-top: 20px;
+}
+
+.hww-hero .btn-row {
+  margin-top: 28px;
+}
+
+.hww-hero__shot {
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f6f3f1;
+  border: 1px solid var(--line);
+  line-height: 0;
+}
+
+.hww-hero__shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hww-block {
+  padding: 72px 0;
+}
+
+.hww-split {
+  display: grid;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+  gap: 36px 56px;
+  align-items: start;
+}
+
+.hww-copy .h2 {
+  margin-top: 12px;
+}
+
+.hww-copy .body {
+  margin-top: 16px;
+  max-width: 42ch;
+}
+
+.hww-panel {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  padding: 22px 22px 18px;
+}
+
+.hww-panel h3 {
+  margin: 0 0 16px;
+  font-family: var(--serif);
+  font-size: clamp(22px, 2vw, 26px);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.hww-rows {
+  margin: 0;
+}
+
+.hww-rows > div {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  border-top: 1px solid var(--line);
+}
+
+.hww-rows > div:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.hww-rows dt,
+.hww-rows dd {
+  margin: 0;
+  padding: 13px 14px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.hww-rows dt {
+  background: var(--brand-tint);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.hww-rows dd {
+  color: var(--body);
+  background: var(--paper);
+}
+
+.hww-decision {
+  background: var(--brand-tint);
+  padding: 26px var(--gutter);
+}
+
+.hww-decision p {
+  max-width: 34ch;
+  margin: 0 auto;
+  text-align: center;
+  font-family: var(--serif);
+  font-size: clamp(20px, 2.2vw, 26px);
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.hww-deliver {
+  scroll-margin-top: var(--header-h);
+  padding-top: 64px;
+  padding-bottom: 28px;
+}
+
+.hww-screen {
+  background: var(--paper);
+  border: 1px solid var(--line-2);
+  border-radius: 12px;
+  padding: 18px 18px 20px;
+  box-shadow: var(--shadow-tile);
+}
+
+.hww-screen__bar {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.hww-screen__bar strong {
+  margin-right: auto;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.hww-screen__bar span:first-of-type {
+  color: var(--brand);
+  font-weight: 600;
+  box-shadow: inset 0 -2px 0 var(--brand);
+  padding-bottom: 8px;
+}
+
+.hww-screen__title {
+  margin: 16px 0 14px;
+  font-family: var(--serif);
+  font-size: 22px;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.hww-screen__fields {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 14px 18px;
+}
+
+.hww-screen__fields span {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.hww-screen__fields b {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 10px;
+  border: 1px solid var(--line-4);
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--ink);
+  font-style: normal;
+  white-space: nowrap;
+}
+
+.hww-screen__fields b svg:last-child {
+  margin-left: auto;
+  color: var(--muted);
+}
+
+.hww-times {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.hww-times span {
+  margin: 0;
+  padding: 7px 4px;
+  border-radius: 4px;
+  background: #f4f1f6;
+  color: var(--ink);
+  font-size: 13px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.hww-times .is-selected {
+  background: var(--brand);
+  color: #fff;
+}
+
+.hww-screen__action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 16px;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 4px;
+  background: var(--brand);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.hww-screen--compact {
+  margin-bottom: 16px;
+  padding: 14px 14px 16px;
+}
+
+.hww-screen--compact .hww-screen__title {
+  font-size: 18px;
+  margin-top: 12px;
+}
+
+.hww-screen--compact .hww-screen__fields {
+  grid-template-columns: minmax(148px, 0.7fr) minmax(0, 1.3fr);
+  align-items: start;
+}
+
+.hww-milestones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px 22px;
+  margin: 56px 0 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--serif);
+  font-size: clamp(22px, 2.4vw, 30px);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  text-align: center;
+}
+
+.hww-milestones li {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hww-milestones__mark {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--brand);
+  flex: 0 0 auto;
+}
+
+.hww-close {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 18px 32px;
+  margin-top: 28px;
+  padding-bottom: 48px;
+}
+
+@media (max-width: 860px) {
+  .hww-hero {
+    padding: 48px 0 16px;
+    text-align: center;
+  }
+
+  .hww-hero__grid,
+  .hww-split,
+  .hww-screen__fields,
+  .hww-screen--compact .hww-screen__fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hww-hero .h1,
+  .hww-hero .lead {
+    margin-inline: auto;
+  }
+
+  .hww-hero .btn-row {
+    justify-content: center;
+  }
+
+  .hww-hero__shot {
+    padding: 0;
+  }
+
+  .hww-block {
+    padding: 48px 0;
+  }
+
+  .hww-deliver {
+    padding-top: 40px;
+  }
+
+  .hww-copy .body {
+    max-width: 66ch;
+  }
+
+  .hww-rows > div {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+
+  .hww-milestones {
+    margin-top: 40px;
+    gap: 12px 8px;
+  }
+
+  .hww-milestones li {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 420px) {
+  .hww-rows > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hww-screen__bar {
+    gap: 10px;
+    font-size: 12px;
+  }
+}
