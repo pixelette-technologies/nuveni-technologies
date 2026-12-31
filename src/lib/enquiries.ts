@@ -48,7 +48,7 @@ if (typeof window !== 'undefined') {
  * browser bundle.
  */
 const QUESTIONS = [
-  ['objective', 'What are you looking to do?'],
+  ['objective', 'What are you looking to achieve?'],
   ['existing', 'Brief summary of the goal or problem'],
 ] as const;
 

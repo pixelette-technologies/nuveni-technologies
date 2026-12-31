@@ -3,6 +3,7 @@
 import { headers } from 'next/headers';
 
 import { contactEmail } from '@/content/company';
+import { PURPOSE_OPTIONS } from '@/content/enquiry-questions';
 import { allowAction, clientKey } from '@/lib/action-limits';
 import { deliverChatContact, deliverEnquiry, type Enquiry } from '@/lib/enquiries';
 import { scoreLead } from '@/lib/lead-score';
@@ -359,9 +360,11 @@ async function acceptEnquiry(
   // whoever can. Lengths are still checked server-side, because `maxLength` on
   // the control is a courtesy to the visitor, not a constraint on a caller.
   if (!objective)
-    errors.objective = 'Please choose what you are looking to do.';
+    errors.objective = 'Please choose what you are looking to achieve.';
   else if (objective.length > MAX.objective)
     errors.objective = 'Please shorten this to under 4,000 characters.';
+  else if (!options.lead && !(PURPOSE_OPTIONS as readonly string[]).includes(objective))
+    errors.objective = 'Please choose what you are looking to achieve.';
 
   if (!existing)
     errors.existing = 'Please add a brief summary of the goal or problem.';

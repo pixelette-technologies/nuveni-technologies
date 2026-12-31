@@ -17,7 +17,7 @@ const blocks: ArchiveBlock[] = [
   ["h2", "Top AI chatbot development service providers in 2025"],
   ["h3", "1. Nuveni Technologies"],
   ["p", "Nuveni Technologies is ranked among the top 30 development companies globally. It also has an overall rating of 4.8 stars along with being rated Top Generative AI Company and Top Artificial Intelligence Company year-on-year, with the most recent ones at the conclusion of 2024."],
-  ["p", "With multiple offices worldwide and headquarters in the USA and the UK since 2018, the company has delivered over 200 successful projects, garnering more than 100 million project views, including clients such as McDonald’s, PSA Groupe, and Lytics."],
+  ["p", "This unpublished archive entry previously named a founding year, client list and project counts. Those claims are withdrawn and are not published."],
   ["p", "Their AI teams build chatbots using advanced NLP and tools like GPT-4 and Dialogflow, providing multilingual support, which integrate with platforms like Salesforce, Shopify, Zendesk, and SAP. Moreover, the team provides end-to-end support, including consultation, design, development, and post-launch support."],
   ["p", "Minimum project size → $25,000+ Hourly rate → $25 - $49 /hr"],
   ["p", "What sets their AI chatbot development services apart is their compliance with governance policies. They’re the Official Secretariat to the UK Parliament’s AI Policy Body (APPG AI); therefore, each chatbot that is implemented aligns with enterprise security standards and government policies."],

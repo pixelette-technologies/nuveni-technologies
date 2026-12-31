@@ -400,27 +400,27 @@ export function homepageServiceSchema() {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'AI put to work',
+            name: 'Software Engineering',
             description:
-              'Help your team handle requests and find information with AI workflows and agents. We agree what the AI can access, what it can do and when your team needs to approve an action.',
+              'Build, improve and connect software, applications and digital platforms, including bespoke business systems, web platforms, mobile apps, SaaS, integration and modernisation.',
           },
         },
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'Software built or rebuilt',
+            name: 'AI & Automation',
             description:
-              'Build a new app or platform, improve existing software or connect the tools your team uses.',
+              'Transform business processes through AI-powered automation, intelligent document processing and controlled AI agents.',
           },
         },
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'Keep your systems performing',
+            name: 'Security & Support',
             description:
-              'Get ongoing help spotting issues, maintaining integrations and updating live software and AI workflows.',
+              'Keep technology protected, reliable and performing effectively through software maintenance, monitoring, quality improvements, security and ongoing care.',
           },
         },
       ],

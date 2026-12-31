@@ -118,7 +118,7 @@ export const company = {
   countriesDelivered: '',
   tagline: 'Technology built for real operations. Software engineered to last.',
   description:
-    'Custom software, connected digital systems, websites, apps, and controlled automation.',
+    'Bespoke software, AI-powered automation and connected digital systems that help businesses operate more efficiently, grow and serve their customers better.',
   linkedin: '',
   /**
    * The company's other social profiles, added 2026-09-22 on founder

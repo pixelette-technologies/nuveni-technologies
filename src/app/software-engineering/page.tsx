@@ -9,9 +9,9 @@ import { breadcrumbSchema, serviceSchema } from '@/lib/schema';
 import { pageMetadata } from '@/lib/seo';
 
 export const metadata = pageMetadata({
-  title: 'Software engineering',
+  title: 'Bespoke software, web and mobile development',
   description:
-    'Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.',
+    'Build, improve and connect software, including bespoke business systems, web platforms, native iOS and Android apps, SaaS, API integration and legacy modernisation.',
   path: '/software-engineering',
 });
 
@@ -86,6 +86,12 @@ export default function EngineeringPage() {
             <ul className={styles.specList}>
               {[
                 {
+                  href: '/software-engineering/custom-software-saas',
+                  title: 'Bespoke business systems',
+                  body: 'Software built around the way the business actually works.',
+                  icon: <Database />,
+                },
+                {
                   href: '/software-engineering/web-platforms',
                   title: 'Web platforms',
                   body: 'Customer portals, workflow systems, and the APIs behind them.',
@@ -93,21 +99,33 @@ export default function EngineeringPage() {
                 },
                 {
                   href: '/software-engineering/mobile-applications',
-                  title: 'Mobile applications',
-                  body: 'Native and cross-platform apps taken through store submission.',
+                  title: 'Native iOS and Android',
+                  body: 'Native mobile apps taken through store submission.',
                   icon: <Mobile />,
                 },
                 {
                   href: '/software-engineering/custom-software-saas',
-                  title: 'Custom software / SaaS',
-                  body: 'Bespoke products and SaaS built around the way the business works.',
+                  title: 'SaaS and product engineering',
+                  body: 'SaaS products and the engineering needed to take them through release.',
                   icon: <Database />,
                 },
                 {
                   href: '/software-engineering/modernisation-integration',
-                  title: 'API / system integrations',
+                  title: 'API and systems integration',
                   body: 'Connect the tools, data, and systems the team already relies on.',
                   icon: <Cloud />,
+                },
+                {
+                  href: '/software-engineering/modernisation-integration',
+                  title: 'Legacy modernisation',
+                  body: 'Improve and replace ageing systems without stopping the work they support.',
+                  icon: <Cloud />,
+                },
+                {
+                  href: '/software-engineering/custom-software-saas',
+                  title: 'Specialist product engineering',
+                  body: 'Focused engineering for products that need more than a generic build.',
+                  icon: <Window />,
                 },
                 {
                   href: '/software-engineering#handover',
@@ -116,7 +134,7 @@ export default function EngineeringPage() {
                   icon: <Shield />,
                 },
               ].map(item => (
-                <li key={item.href}>
+                <li key={item.title}>
                   <Link className={styles.spec} href={item.href}>
                     <span className={styles.icon}>{item.icon}</span>
                     <span>

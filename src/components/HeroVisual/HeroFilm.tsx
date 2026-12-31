@@ -41,8 +41,8 @@ export function HeroFilm() {
     <figure className="ha ha--film">
       <HeroVideo
         height={720}
-        poster="/video/home-hero-poster.webp"
-        src="/video/home-hero-old.mp4"
+        poster="/video/ai-hero-poster.webp"
+        src="/video/ai-hero.mp4"
         variant="wide"
         width={1280}
       />

@@ -4,6 +4,7 @@ import { track } from '@vercel/analytics/react';
 import Link from 'next/link';
 import { type FormEvent, useActionState, useEffect, useRef, useState } from 'react';
 
+import { PURPOSE_OPTIONS, QUESTIONS } from '@/content/enquiry-questions';
 import { ANALYTICS_ENABLED, ANALYTICS_EVENTS, ANALYTICS_SURFACES } from '@/lib/analytics';
 import { analyticsAllowed } from '@/lib/privacy';
 
@@ -145,7 +146,13 @@ function Field({
  * every answer, "Please check the highlighted fields." included, so a visitor
  * who mistyped an email lost the whole enquiry.
  */
-export function ContactForm({ contactEmail }: { contactEmail: string }) {
+export function ContactForm({
+  contactEmail,
+  defaultObjective = '',
+}: {
+  contactEmail: string;
+  defaultObjective?: string;
+}) {
   const [serverState, formAction] = useActionState(submitContact, initialState);
   const [clientState, setClientState] = useState<FormState | null>(null);
   const [pending, setPending] = useState(false);
@@ -269,24 +276,24 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
 
           <div className="field">
             <label className="field__label" htmlFor="field-objective">
-              What are you looking to do?
+              {QUESTIONS.objective}
             </label>
             <select
               id="field-objective"
               name="objective"
               required
-              defaultValue=""
+              defaultValue={defaultObjective}
               aria-invalid={err.objective ? true : undefined}
               aria-describedby={err.objective ? 'err-objective' : undefined}
             >
               <option value="" disabled>
                 Choose one
               </option>
-              <option>Build a website or app</option>
-              <option>Automate a workflow or AI agent</option>
-              <option>Improve or connect existing systems</option>
-              <option>Request a private demo</option>
-              <option>Ongoing support and security</option>
+              {PURPOSE_OPTIONS.map(option => (
+                <option key={option} value={option}>
+                  {option}
+                </option>
+              ))}
             </select>
             {err.objective ? (
               <span className="field__error" id="err-objective">
@@ -297,11 +304,15 @@ export function ContactForm({ contactEmail }: { contactEmail: string }) {
 
           <Field
             name="existing"
-            label="Brief summary of the goal or problem"
+            label={QUESTIONS.existing}
             rows={4}
             maxLength={4000}
             error={err.existing}
           />
+
+          <p className="small" style={{ fontSize: 12.5 }}>
+            Please do not include sensitive personal or client data in this form.
+          </p>
 
           {/* Honeypot: hidden from people, irresistible to bots. */}
           <div aria-hidden className="honeypot">

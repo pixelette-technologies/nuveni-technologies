@@ -193,7 +193,7 @@ export default function OpengraphImage() {
         </div>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 21, color: '#5C6360' }}>
-          <span>Custom software, connected systems, and controlled automation</span>
+          <span>Bespoke software, AI-powered automation and connected digital systems</span>
         </div>
       </div>
     ),

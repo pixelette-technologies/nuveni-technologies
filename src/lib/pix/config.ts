@@ -13,6 +13,11 @@
  * NAMES and nothing else. API keys are read at the point of use, server-side,
  * and never pass through configuration that something else might log.
  *
+ * Provider keys arrive as environment values named at the point of use
+ * (`PIX_T_PROVIDER_ENABLED`, and the provider credential the adapter reads).
+ * This file names models and budgets only. A missing key, model, or budget
+ * keeps paid inference off.
+ *
  * MONEY IS NOT HARD-CODED. Section 37 is explicit that budget figures must not
  * live in application logic; they arrive as environment values, and the
  * defaults below are deliberately ZERO so that an unconfigured deployment

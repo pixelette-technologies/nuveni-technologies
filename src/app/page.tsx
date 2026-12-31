@@ -18,8 +18,16 @@ export const metadata = homepageMetadata();
 
 const offers = [
   {
+    title: 'Software Engineering',
+    body: 'Build, improve and connect software, applications and digital platforms. Focus on bespoke business systems, web platforms, mobile apps, SaaS, integration and modernisation.',
+    href: '/software-engineering',
+    link: 'Software Engineering',
+    route: BUYER_ROUTES.BUILD_SOFTWARE,
+    sublinks: [],
+  },
+  {
     title: 'AI & Automation',
-    body: 'Take repetitive work off your team’s plate with workflow automation, document processing, and controlled AI agents that keep human approval steps and a clear audit trail.',
+    body: 'Transform business processes through AI-powered automation, intelligent document processing and controlled AI agents.',
     href: '/ai-and-automation',
     link: 'AI & Automation',
     route: BUYER_ROUTES.AI_AUTOMATION,
@@ -29,16 +37,8 @@ const offers = [
     ],
   },
   {
-    title: 'Software Engineering',
-    body: 'Build new web platforms, mobile apps, and custom business software. Improve existing products and connect the tools your team already relies on.',
-    href: '/software-engineering',
-    link: 'Software Engineering',
-    route: BUYER_ROUTES.BUILD_SOFTWARE,
-    sublinks: [],
-  },
-  {
     title: 'Security & Support',
-    body: 'Keep live software and workflows reliable, fast, and protected with security-by-design, access controls, monitoring, updates, and ongoing care.',
+    body: 'Keep technology protected, reliable and performing effectively. Focus on software maintenance, monitoring, quality improvements, security and ongoing care.',
     href: '/security-and-support',
     link: 'Security & Support',
     route: BUYER_ROUTES.RUN_IMPROVE,
@@ -48,38 +48,38 @@ const offers = [
 
 const centre = [
   {
-    title: 'Built for real customers',
-    body: 'Systems are designed around the people who use them, not around a generic template.',
-    href: '/software-engineering',
-  },
-  {
-    title: 'Connected to existing tools',
-    body: 'New work joins the software, data, and workflows the business already runs.',
+    title: 'Improve your business performance',
+    body: 'Make better use of technology, software and AI to increase productivity, improve processes and support growth.',
     href: '/ai-and-automation',
   },
   {
-    title: 'Supported by accountable people',
-    body: 'Named owners stay responsible for delivery, handover, and optional ongoing care.',
-    href: '/security-and-support',
+    title: 'Get more from your existing technology',
+    body: 'Improve, connect and modernise the systems your business already depends on.',
+    href: '/software-engineering',
+  },
+  {
+    title: 'Build something new',
+    body: 'Develop software, mobile applications, digital products and AI-enabled solutions.',
+    href: '/software-engineering',
   },
 ] as const;
 
 const stages = [
   {
     name: 'Discover',
-    body: 'Agree the problem, scope, and fixed plan before work starts.',
+    body: 'Understand the business problem, explore the options and agree the right solution and scope.',
     href: '/how-we-work',
     link: 'How we work',
   },
   {
     name: 'Deliver',
-    body: 'Design, build, connect, and test securely with you before launch.',
+    body: 'Design, build, connect and test securely, with agreed outcomes before launch.',
     href: '/how-we-work#deliver',
     link: 'See how we deliver',
   },
   {
     name: 'Run',
-    body: 'Optional ongoing care to keep everything fast, secure, and up to date.',
+    body: 'Keep technology effective, reliable and secure through agreed support and ongoing improvement.',
     href: '/security-and-support',
     link: 'Explore ongoing support',
   },
@@ -108,7 +108,8 @@ export default function HomePage() {
               <span className="hero-offer__line">Software engineered to last.</span>
             </h1>
             <p className="lead">
-              Custom software, connected digital systems, websites, apps, and controlled automation.
+              Bespoke software, AI-powered automation and connected digital systems that help
+              businesses operate more efficiently, grow and serve their customers better.
             </p>
             <div className="btn-row">
               <Cta
@@ -175,6 +176,10 @@ export default function HomePage() {
         <h2 className="h2" id="centre-heading">
           Your business, at the centre
         </h2>
+        <p className="lead">
+          We start by understanding what you want to achieve, then bring together strategic thinking
+          and technical expertise to develop the right technology solution for your business.
+        </p>
         <div className="offer-panels">
           {centre.map(item => (
             <article className="offer-panel" key={item.title}>

@@ -1,4 +1,4 @@
-import { HeroStill } from '@/components/HeroStill';
+import { HeroVideo } from '@/components/HeroVideo';
 import { Cta, FLink, JsonLd, Section } from '@/components/ui';
 import { Layers, Shield } from '@/components/Icons';
 import { breadcrumbSchema, serviceSchema } from '@/lib/schema';
@@ -13,9 +13,9 @@ const talk = analyticsAttrs(ANALYTICS_EVENTS.BOOK_CONVERSATION_CTA, {
 });
 
 export const metadata = pageMetadata({
-  title: 'Workflow Automation',
+  title: 'Workflow automation and document processing',
   description:
-    'Connect your systems so your team can see what needs attention and act with the right information. We build workflows that use AI where it helps and keep important decisions with your team.',
+    'AI-powered business process automation, intelligent document processing, intake, triage and approvals, with important decisions kept with your team.',
   path: '/ai-and-automation/workflow-automation',
 });
 
@@ -45,7 +45,7 @@ export default function WorkflowAutomationPage() {
         data={serviceSchema({
           name: 'Workflow Automation',
           description:
-            'Workflows that connect the systems a team already uses, apply AI where it helps, and keep important decisions with the team.',
+            'AI-powered business process automation, intelligent document processing, intake, triage and approvals.',
           path: '/ai-and-automation/workflow-automation',
           serviceType: 'Business process automation',
         })}
@@ -63,21 +63,24 @@ export default function WorkflowAutomationPage() {
           <div className="hero-split__copy">
             <h1 className="h1">Automate a business workflow</h1>
             <p className="lead">
-              Document intake, triage, reconciliation, approvals, and connecting the tools your
-              team already uses. We build workflows that use AI where it helps and keep important
-              decisions with your team.
+              AI-powered business process automation and intelligent document processing, covering
+              intake, triage and approvals. We explain the outcome for your team and keep important
+              decisions with them.
             </p>
             <div className="btn-row">
               <Cta href="/contact" analytics={talk}>
                 Discuss a workflow
               </Cta>
-              <Cta href="/our-work" variant="secondary">
-                Request a private demo
-              </Cta>
             </div>
           </div>
           <div className="hero-split__viz">
-            <HeroStill src="/video/ai-hero-poster.webp" />
+            <HeroVideo
+              height={720}
+              poster="/video/ai-hero-poster.webp"
+              src="/video/ai-hero.mp4"
+              variant="wide"
+              width={1280}
+            />
           </div>
         </div>
       </div>
@@ -118,20 +121,6 @@ export default function WorkflowAutomationPage() {
             </ol>
           </section>
 
-          <section className="wx-demo" aria-labelledby="workflow-demo-heading">
-            <h2 className="h2" id="workflow-demo-heading">
-              Want to see a working workflow?
-            </h2>
-            <p className="body">
-              Tell us which process you’d like to improve. In a private session, we can show you how
-              a workflow handles the steps, approvals and exceptions.
-            </p>
-            <div className="btn-row">
-              <Cta href="/our-work" analytics={talk}>
-                Request a private demo
-              </Cta>
-            </div>
-          </section>
         </div>
       </section>
     </div>

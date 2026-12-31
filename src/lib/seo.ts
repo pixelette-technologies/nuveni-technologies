@@ -54,9 +54,9 @@ import { SITE_IN_DEVELOPMENT } from '@/content/launch';
  * and still comfortably inside the practical limit where 162 was not.
  */
 export const HOMEPAGE_SEO = {
-  title: 'Software and automation | Nuveni Technologies',
+  title: 'Software, AI and automation | Nuveni Technologies',
   description:
-    'Custom software, connected digital systems, websites, apps, and controlled automation for real operations.',
+    'Bespoke software, AI-powered automation and connected digital systems that help businesses operate more efficiently.',
   h1: 'Technology built for real operations. Software engineered to last.',
 } as const;
 

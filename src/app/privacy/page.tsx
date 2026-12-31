@@ -192,15 +192,15 @@ export default function PrivacyPage() {
           <h3 className="h4">What you give us</h3>
           <p className="body">
             If you complete the enquiry form we receive your name, your work email address, your
-            company or organisation if you give one, what you are looking to do, and a brief summary
-            of the goal or problem. If you email us instead, we have whatever you put in that
+            company or organisation if you give one, what you are looking to achieve, and a brief
+            summary of the goal or problem. If you email us instead, we have whatever you put in that
             message and whatever follows in the conversation.
           </p>
           <p className="body">
             If you use Pix T, the assistant on this site, it asks for your name and your work email
             before the conversation starts, and we record them as soon as you give them, so that we
-            can reply even if you leave before finishing. It then asks what you are looking to do,
-            for a brief summary of the goal or problem, and which company you are with. You can skip
+            can reply even if you leave before finishing. It then asks what you are looking to
+            achieve, for a brief summary of the goal or problem, and which company you are with. You can skip
             the company question or stop at any point. When you finish, your answers are sent to us
             with your name and email as an enquiry.{' '}
             <strong>
@@ -382,7 +382,7 @@ export default function PrivacyPage() {
             (cold, warm, hot or urgent) so that we can see which enquiries to answer first. The score
             uses only what you told Pix T: whether your email address is at a company&rsquo;s own
             domain or a personal email provider, whether you named a company, what you are looking
-            to do, and how much you told us in the brief summary of the goal or problem.{' '}
+            to achieve, and how much you told us in the brief summary of the goal or problem.{' '}
             <strong>It uses nothing about your device or how you browsed the site.</strong> The score
             is stored with your enquiry, together with the reasons for it, and you can ask us for
             both. It only affects the order in which we look at enquiries: a person reads every

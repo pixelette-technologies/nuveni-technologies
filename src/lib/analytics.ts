@@ -92,6 +92,12 @@ export const ANALYTICS_ENABLED: boolean = false;
  */
 export const GOOGLE_ANALYTICS_ENABLED: boolean = false;
 
+/**
+ * The only place a new GA4 measurement ID is pasted. Leave this empty until
+ * an approved ID exists. Do not revive the previous company's ID. Both
+ * analytics switches stay false until the privacy and cookies pages describe
+ * the tag that actually runs.
+ */
 export const GOOGLE_ANALYTICS_ID = '';
 
 /* ------------------------------------------------------------------------ *

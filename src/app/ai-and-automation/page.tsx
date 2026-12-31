@@ -3,9 +3,9 @@ import { breadcrumbSchema, serviceSchema } from '@/lib/schema';
 import { pageMetadata } from '@/lib/seo';
 
 export const metadata = pageMetadata({
-  title: 'AI & Automation',
+  title: 'AI automation, agents and document processing',
   description:
-    'We build AI agents and automate recurring work, connected to the systems you already use.',
+    'AI-powered automation, intelligent document processing and controlled AI agents, connected to the systems you already use.',
   path: '/ai-and-automation',
 });
 
@@ -59,9 +59,6 @@ export default function AiAutomationPage() {
               <Cta href="/contact">Discuss an AI project</Cta>
               <Cta href="#what-we-build" variant="secondary">
                 Explore what we build
-              </Cta>
-              <Cta href="/our-work" variant="secondary">
-                Request a private demo
               </Cta>
             </div>
           </div>

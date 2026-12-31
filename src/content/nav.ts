@@ -48,8 +48,8 @@ export type NavItem = {
  * The header is this company's own practices.
  */
 export const primaryNav: NavItem[] = [
-  { href: '/ai-and-automation', label: 'AI & Automation' },
   { href: '/software-engineering', label: 'Software Engineering' },
+  { href: '/ai-and-automation', label: 'AI & Automation' },
   /*
    * ADDED 2026-09-22 on founder instruction: the Run service gets a top-level
    * entry after Software Engineering, and its menu text is just "Support".
@@ -283,8 +283,8 @@ export const footerColumns: { heading: string; items: NavItem[] }[] = [
   {
     heading: 'Services',
     items: [
-      { href: '/ai-and-automation', label: 'AI & Automation' },
       { href: '/software-engineering', label: 'Software Engineering' },
+      { href: '/ai-and-automation', label: 'AI & Automation' },
       { href: '/security-and-support', label: 'Security & Support' },
     ],
   },

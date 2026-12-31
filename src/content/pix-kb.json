@@ -4,40 +4,40 @@
   "pages": 29,
   "faqs": 146,
   "pointers": 0,
-  "sections": 163
+  "sections": 166
  },
  "docs": [
   {
    "kind": "page",
    "title": "About",
-   "text": "Nuveni Technologies is a UK software engineering and automation company built to solve real operational problems.",
+   "text": "Nuveni Technologies is a UK-led technology solutions company combining strategic business expertise with software engineering, AI and automation.",
    "path": "/about"
   },
   {
    "kind": "section",
    "title": "Who we are",
-   "text": "A UK-based software engineering and automation company built to solve real operational problems without consultancy bloat or unvetted freelancers.",
+   "text": "Nuveni Technologies is a UK-led technology solutions company combining strategic business expertise with software engineering, AI and automation. We help organisations identify worthwhile technology opportunities and deliver dependable solutions that support their objectives.",
    "path": "/about",
    "page": "About"
   },
   {
    "kind": "section",
-   "title": "How we are structured",
-   "text": "UK-led commercial and programme oversight, backed by specialist engineering, QA, and security capability scaled to each project.",
+   "title": "How we work",
+   "text": "Accountable leadership and appropriate specialist engineering, quality and security capability scaled to each project. We combine business understanding and technical implementation.",
    "path": "/about",
    "page": "About"
   },
   {
    "kind": "section",
    "title": "Our standards",
-   "text": "Agreed scope and ownership upfront, human-in-the-loop controls on sensitive automation, regional data residency options, and documented handover.",
+   "text": "Clear scope, appropriate human oversight, secure delivery and documented handover.",
    "path": "/about",
    "page": "About"
   },
   {
    "kind": "section",
    "title": "Where we work",
-   "text": "Supporting SMEs and founders across the UK, Middle East, and US.",
+   "text": "UK-led, supporting organisations wherever project scope and delivery arrangements are appropriate.",
    "path": "/about",
    "page": "About"
   },
@@ -49,8 +49,8 @@
   },
   {
    "kind": "page",
-   "title": "AI Agents & Multi-Agent Systems",
-   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "title": "AI agents for business applications",
+   "text": "AI agents and assistants for bounded business tasks, with appropriate oversight, including AI integration into existing business applications.",
    "path": "/ai-and-automation/agentic-ai-multi-agent"
   },
   {
@@ -297,8 +297,8 @@
   },
   {
    "kind": "page",
-   "title": "LLM Integration & RAG",
-   "text": "Add model intelligence to existing products with retrieval, permissions and grounded context, rather than a chat box bolted to the side.",
+   "title": "AI integration into existing products",
+   "text": "Add AI to existing products with retrieval, permissions and grounded answers a reader can check, rather than a chat box bolted to the side.",
    "path": "/ai-and-automation/llm-integration-rag"
   },
   {
@@ -306,117 +306,117 @@
    "title": "Retrieval over your own content",
    "text": "Documents, records, tickets, policies and the knowledge that currently lives in three systems and one person’s head. Chunking, indexing and ranking designed around how the content is actually written.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "section",
    "title": "Permissions and entitlements",
    "text": "Retrieval that respects who is allowed to see what. Permissions are modelled first and the index is built second, because a model that can reach everything is a data-protection incident waiting for a prompt.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "section",
    "title": "Grounded answers with citations",
    "text": "Output tied to the source passages it came from, so a reader can check it. Ungrounded fluency is the single most expensive failure mode in this category.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "section",
-   "title": "Context and prompt engineering",
-   "text": "What goes into the window, in what order, at what cost, with the assembly written as code that can be tested rather than a string somebody edits in production.",
+   "title": "Grounded answers a reader can check",
+   "text": "Answers tied to the documents and records the product is allowed to use, so a reader can see where the answer came from and when the available material does not cover the question.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "section",
    "title": "Model selection, routing and fallback",
    "text": "Which model handles which class of request, what happens when a provider degrades, and how you move between them without rewriting the product.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "section",
    "title": "Cost and latency budgets",
    "text": "Tokens per unit of work, caching, batching and an agreed response-time target, so the feature is affordable at the volume you actually expect.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "section",
    "title": "It answers confidently from nothing",
    "text": "No grounding, no citation, no refusal path. The fix is retrieval design and an explicit “I do not know”, not a sterner prompt.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "section",
    "title": "It answers from documents the user may not see",
    "text": "Entitlements were applied to the application and not to the index. This is the failure that stops enterprise rollouts.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "section",
    "title": "It was right in the demonstration",
    "text": "A handful of questions is not a test set. Without a graded golden set you have an anecdote with a launch date.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "section",
    "title": "It cost four times the estimate",
    "text": "Context assembled without a budget, no caching, and a model chosen for the hardest request and used for all of them.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "section",
    "title": "What the integration involves",
    "text": "The model is the smallest decision in this list. Everything else is what determines whether the feature is reliable, affordable and defensible.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "section",
    "title": "All of them are design problems, not model problems",
    "text": "Every one of these is recoverable, and every one is considerably cheaper to prevent than to discover in front of a customer.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "faq",
    "title": "What is RAG and when is it the right approach?",
    "text": "Retrieval-augmented generation means the model answers from passages retrieved out of your own content at the time of the question, rather than from what it absorbed in training. It is the right approach when answers must reflect current, organisation-specific material and must be checkable against a source, which covers most enterprise knowledge use cases.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "faq",
    "title": "Can you add AI to a product we already have?",
    "text": "Yes, and it is one of the most common engagements. Model or agent capability is integrated into an existing application, knowledge base or workflow while preserving the systems, permissions and controls already in place, rather than requiring the product to be rebuilt around the feature.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "faq",
    "title": "Can you build a chatbot for our business?",
    "text": "Usually what is wanted is not a chatbot in the 2017 sense but an assistant that answers from your own documents, records and policies, respects who is allowed to see what, and cites the passage it answered from. That is retrieval work rather than conversation design, and it is what this page describes. Where the need genuinely is a scripted flow over a handful of known questions, a simpler tool is cheaper and we will say so rather than build a model into it.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "faq",
    "title": "How do you stop a model answering from documents a user is not allowed to see?",
    "text": "By modelling permissions before the index is built, so entitlements are enforced at retrieval rather than applied afterwards in the application layer. Retrieval that respects who is allowed to see what is the part of enterprise RAG that most often decides whether a rollout goes ahead.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "page",
-   "title": "AI & Automation",
-   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "title": "AI automation, agents and document processing",
+   "text": "AI-powered automation, intelligent document processing and controlled AI agents, connected to the systems you already use.",
    "path": "/ai-and-automation"
   },
   {
@@ -424,14 +424,14 @@
    "title": "Automate a business workflow",
    "text": "Process documents and requests, route work for review and move approved information between systems.",
    "path": "/ai-and-automation",
-   "page": "AI & Automation"
+   "page": "AI automation, agents and document processing"
   },
   {
    "kind": "section",
    "title": "Build an AI agent",
    "text": "Give an agent a defined task, access to approved tools and clear limits on what it can do. Include human approval where it matters.",
    "path": "/ai-and-automation",
-   "page": "AI & Automation"
+   "page": "AI automation, agents and document processing"
   },
   {
    "kind": "page",
@@ -650,8 +650,8 @@
   },
   {
    "kind": "page",
-   "title": "Workflow Automation",
-   "text": "Connect your systems so your team can see what needs attention and act with the right information. We build workflows that use AI where it helps and keep important decisions with your team.",
+   "title": "Workflow automation and document processing",
+   "text": "AI-powered business process automation, intelligent document processing, intake, triage and approvals, with important decisions kept with your team.",
    "path": "/ai-and-automation/workflow-automation"
   },
   {
@@ -659,26 +659,26 @@
    "title": "Connect systems that hold different parts of the answer",
    "text": "Bring together the records, rules and tools your team needs to act.",
    "path": "/ai-and-automation/workflow-automation",
-   "page": "Workflow Automation"
+   "page": "Workflow automation and document processing"
   },
   {
    "kind": "section",
    "title": "Build in approvals and access limits",
    "text": "Agree what an agent can read or change, who approves important actions and what happens when information is missing.",
    "path": "/ai-and-automation/workflow-automation",
-   "page": "Workflow Automation"
+   "page": "Workflow automation and document processing"
   },
   {
    "kind": "section",
    "title": "Test, launch and maintain the workflow",
    "text": "Test representative cases and exceptions, agree who owns the workflow after handover and offer ongoing support as systems and rules change.",
    "path": "/ai-and-automation/workflow-automation",
-   "page": "Workflow Automation"
+   "page": "Workflow automation and document processing"
   },
   {
    "kind": "page",
    "title": "Discuss a project",
-   "text": "Tell us what you want to build, automate, or improve. One of us replies within 1 business day.",
+   "text": "Tell us what you want to build, automate, or improve. We will reply using the work email you provide.",
    "path": "/contact"
   },
   {
@@ -743,7 +743,7 @@
   {
    "kind": "page",
    "title": "Our work",
-   "text": "Live systems are demonstrated privately to protect operational data. Request a private demo of workflow automation, AI agents, web platforms, or internal tools.",
+   "text": "Live systems are demonstrated privately to protect operational data. Request a private demo when an approved demonstration is available.",
    "path": "/our-work"
   },
   {
@@ -754,43 +754,43 @@
   },
   {
    "kind": "section",
-   "title": "AI & Automation",
-   "text": "Take repetitive work off your team’s plate with workflow automation, document processing, and controlled AI agents that keep human approval steps and a clear audit trail.",
+   "title": "Software Engineering",
+   "text": "Build, improve and connect software, applications and digital platforms. Focus on bespoke business systems, web platforms, mobile apps, SaaS, integration and modernisation.",
    "path": "/",
    "page": "Home"
   },
   {
    "kind": "section",
-   "title": "Software Engineering",
-   "text": "Build new web platforms, mobile apps, and custom business software. Improve existing products and connect the tools your team already relies on.",
+   "title": "AI & Automation",
+   "text": "Transform business processes through AI-powered automation, intelligent document processing and controlled AI agents.",
    "path": "/",
    "page": "Home"
   },
   {
    "kind": "section",
    "title": "Security & Support",
-   "text": "Keep live software and workflows reliable, fast, and protected with security-by-design, access controls, monitoring, updates, and ongoing care.",
+   "text": "Keep technology protected, reliable and performing effectively. Focus on software maintenance, monitoring, quality improvements, security and ongoing care.",
    "path": "/",
    "page": "Home"
   },
   {
    "kind": "section",
-   "title": "Built for real customers",
-   "text": "Systems are designed around the people who use them, not around a generic template.",
+   "title": "Improve your business performance",
+   "text": "Make better use of technology, software and AI to increase productivity, improve processes and support growth.",
    "path": "/",
    "page": "Home"
   },
   {
    "kind": "section",
-   "title": "Connected to existing tools",
-   "text": "New work joins the software, data, and workflows the business already runs.",
+   "title": "Get more from your existing technology",
+   "text": "Improve, connect and modernise the systems your business already depends on.",
    "path": "/",
    "page": "Home"
   },
   {
    "kind": "section",
-   "title": "Supported by accountable people",
-   "text": "Named owners stay responsible for delivery, handover, and optional ongoing care.",
+   "title": "Build something new",
+   "text": "Develop software, mobile applications, digital products and AI-enabled solutions.",
    "path": "/",
    "page": "Home"
   },
@@ -1418,44 +1418,65 @@
   },
   {
    "kind": "page",
-   "title": "Software engineering",
-   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "title": "Bespoke software, web and mobile development",
+   "text": "Build, improve and connect software, including bespoke business systems, web platforms, native iOS and Android apps, SaaS, API integration and legacy modernisation.",
    "path": "/software-engineering"
+  },
+  {
+   "kind": "section",
+   "title": "Bespoke business systems",
+   "text": "Software built around the way the business actually works.",
+   "path": "/software-engineering",
+   "page": "Bespoke software, web and mobile development"
   },
   {
    "kind": "section",
    "title": "Web platforms",
    "text": "Customer portals, workflow systems, and the APIs behind them.",
    "path": "/software-engineering",
-   "page": "Software engineering"
+   "page": "Bespoke software, web and mobile development"
   },
   {
    "kind": "section",
-   "title": "Mobile applications",
-   "text": "Native and cross-platform apps taken through store submission.",
+   "title": "Native iOS and Android",
+   "text": "Native mobile apps taken through store submission.",
    "path": "/software-engineering",
-   "page": "Software engineering"
+   "page": "Bespoke software, web and mobile development"
   },
   {
    "kind": "section",
-   "title": "Custom software / SaaS",
-   "text": "Bespoke products and SaaS built around the way the business works.",
+   "title": "SaaS and product engineering",
+   "text": "SaaS products and the engineering needed to take them through release.",
    "path": "/software-engineering",
-   "page": "Software engineering"
+   "page": "Bespoke software, web and mobile development"
   },
   {
    "kind": "section",
-   "title": "API / system integrations",
+   "title": "API and systems integration",
    "text": "Connect the tools, data, and systems the team already relies on.",
    "path": "/software-engineering",
-   "page": "Software engineering"
+   "page": "Bespoke software, web and mobile development"
+  },
+  {
+   "kind": "section",
+   "title": "Legacy modernisation",
+   "text": "Improve and replace ageing systems without stopping the work they support.",
+   "path": "/software-engineering",
+   "page": "Bespoke software, web and mobile development"
+  },
+  {
+   "kind": "section",
+   "title": "Specialist product engineering",
+   "text": "Focused engineering for products that need more than a generic build.",
+   "path": "/software-engineering",
+   "page": "Bespoke software, web and mobile development"
   },
   {
    "kind": "section",
    "title": "Testing and handover support",
    "text": "Tests, a release path, and a documented handover before launch.",
    "path": "/software-engineering",
-   "page": "Software engineering"
+   "page": "Bespoke software, web and mobile development"
   },
   {
    "kind": "page",
@@ -1577,163 +1598,163 @@
   {
    "kind": "faq",
    "title": "what does nuveni do",
-   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "text": "AI-powered automation, intelligent document processing and controlled AI agents, connected to the systems you already use.",
    "path": "/ai-and-automation",
-   "page": "AI & Automation"
+   "page": "AI automation, agents and document processing"
   },
   {
    "kind": "faq",
    "title": "what do you do",
-   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "text": "AI-powered automation, intelligent document processing and controlled AI agents, connected to the systems you already use.",
    "path": "/ai-and-automation",
-   "page": "AI & Automation"
+   "page": "AI automation, agents and document processing"
   },
   {
    "kind": "faq",
    "title": "what services do you offer",
-   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "text": "AI-powered automation, intelligent document processing and controlled AI agents, connected to the systems you already use.",
    "path": "/ai-and-automation",
-   "page": "AI & Automation"
+   "page": "AI automation, agents and document processing"
   },
   {
    "kind": "faq",
    "title": "tell me about your company",
-   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "text": "AI-powered automation, intelligent document processing and controlled AI agents, connected to the systems you already use.",
    "path": "/ai-and-automation",
-   "page": "AI & Automation"
+   "page": "AI automation, agents and document processing"
   },
   {
    "kind": "faq",
    "title": "what kind of company is nuveni",
-   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "text": "AI-powered automation, intelligent document processing and controlled AI agents, connected to the systems you already use.",
    "path": "/ai-and-automation",
-   "page": "AI & Automation"
+   "page": "AI automation, agents and document processing"
   },
   {
    "kind": "faq",
    "title": "what can you help me with",
-   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "text": "AI-powered automation, intelligent document processing and controlled AI agents, connected to the systems you already use.",
    "path": "/ai-and-automation",
-   "page": "AI & Automation"
+   "page": "AI automation, agents and document processing"
   },
   {
    "kind": "faq",
    "title": "who are you",
-   "text": "Nuveni Technologies is a UK software engineering and automation company built to solve real operational problems.",
+   "text": "Nuveni Technologies is a UK-led technology solutions company combining strategic business expertise with software engineering, AI and automation.",
    "path": "/about",
    "page": "About"
   },
   {
    "kind": "faq",
    "title": "tell me about nuveni technologies",
-   "text": "Nuveni Technologies is a UK software engineering and automation company built to solve real operational problems.",
+   "text": "Nuveni Technologies is a UK-led technology solutions company combining strategic business expertise with software engineering, AI and automation.",
    "path": "/about",
    "page": "About"
   },
   {
    "kind": "faq",
    "title": "where is nuveni based",
-   "text": "Nuveni Technologies is a UK software engineering and automation company built to solve real operational problems.",
+   "text": "Nuveni Technologies is a UK-led technology solutions company combining strategic business expertise with software engineering, AI and automation.",
    "path": "/about",
    "page": "About"
   },
   {
    "kind": "faq",
    "title": "about the company",
-   "text": "Nuveni Technologies is a UK software engineering and automation company built to solve real operational problems.",
+   "text": "Nuveni Technologies is a UK-led technology solutions company combining strategic business expertise with software engineering, AI and automation.",
    "path": "/about",
    "page": "About"
   },
   {
    "kind": "faq",
    "title": "do you make ai agents",
-   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "text": "AI agents and assistants for bounded business tasks, with appropriate oversight, including AI integration into existing business applications.",
    "path": "/ai-and-automation/agentic-ai-multi-agent",
-   "page": "AI Agents & Multi-Agent Systems"
+   "page": "AI agents for business applications"
   },
   {
    "kind": "faq",
    "title": "can you build an ai agent for us",
-   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "text": "AI agents and assistants for bounded business tasks, with appropriate oversight, including AI integration into existing business applications.",
    "path": "/ai-and-automation/agentic-ai-multi-agent",
-   "page": "AI Agents & Multi-Agent Systems"
+   "page": "AI agents for business applications"
   },
   {
    "kind": "faq",
    "title": "agentic workflows",
-   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "text": "AI agents and assistants for bounded business tasks, with appropriate oversight, including AI integration into existing business applications.",
    "path": "/ai-and-automation/agentic-ai-multi-agent",
-   "page": "AI Agents & Multi-Agent Systems"
+   "page": "AI agents for business applications"
   },
   {
    "kind": "faq",
    "title": "can you build autonomous agents",
-   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "text": "AI agents and assistants for bounded business tasks, with appropriate oversight, including AI integration into existing business applications.",
    "path": "/ai-and-automation/agentic-ai-multi-agent",
-   "page": "AI Agents & Multi-Agent Systems"
+   "page": "AI agents for business applications"
   },
   {
    "kind": "faq",
    "title": "can you add ai to our app",
-   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "text": "Build, improve and connect software, including bespoke business systems, web platforms, native iOS and Android apps, SaaS, API integration and legacy modernisation.",
    "path": "/software-engineering",
-   "page": "Software engineering"
+   "page": "Bespoke software, web and mobile development"
   },
   {
    "kind": "faq",
    "title": "integrate ai into our product",
-   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "text": "Build, improve and connect software, including bespoke business systems, web platforms, native iOS and Android apps, SaaS, API integration and legacy modernisation.",
    "path": "/software-engineering",
-   "page": "Software engineering"
+   "page": "Bespoke software, web and mobile development"
   },
   {
    "kind": "faq",
    "title": "add ai features to existing software",
-   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "text": "Build, improve and connect software, including bespoke business systems, web platforms, native iOS and Android apps, SaaS, API integration and legacy modernisation.",
    "path": "/software-engineering",
-   "page": "Software engineering"
+   "page": "Bespoke software, web and mobile development"
   },
   {
    "kind": "faq",
    "title": "put ai into our system",
-   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "text": "Build, improve and connect software, including bespoke business systems, web platforms, native iOS and Android apps, SaaS, API integration and legacy modernisation.",
    "path": "/software-engineering",
-   "page": "Software engineering"
+   "page": "Bespoke software, web and mobile development"
   },
   {
    "kind": "faq",
    "title": "our project is stuck can you help",
-   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "text": "Build, improve and connect software, including bespoke business systems, web platforms, native iOS and Android apps, SaaS, API integration and legacy modernisation.",
    "path": "/software-engineering",
-   "page": "Software engineering"
+   "page": "Bespoke software, web and mobile development"
   },
   {
    "kind": "faq",
    "title": "can you rescue our project",
-   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "text": "Build, improve and connect software, including bespoke business systems, web platforms, native iOS and Android apps, SaaS, API integration and legacy modernisation.",
    "path": "/software-engineering",
-   "page": "Software engineering"
+   "page": "Bespoke software, web and mobile development"
   },
   {
    "kind": "faq",
    "title": "our developer left can you continue",
-   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "text": "Build, improve and connect software, including bespoke business systems, web platforms, native iOS and Android apps, SaaS, API integration and legacy modernisation.",
    "path": "/software-engineering",
-   "page": "Software engineering"
+   "page": "Bespoke software, web and mobile development"
   },
   {
    "kind": "faq",
    "title": "take over our codebase",
-   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "text": "Build, improve and connect software, including bespoke business systems, web platforms, native iOS and Android apps, SaaS, API integration and legacy modernisation.",
    "path": "/software-engineering",
-   "page": "Software engineering"
+   "page": "Bespoke software, web and mobile development"
   },
   {
    "kind": "faq",
    "title": "finish a half built app",
-   "text": "Build a new product, prepare an existing one for its next release, or connect the systems your team relies on.",
+   "text": "Build, improve and connect software, including bespoke business systems, web platforms, native iOS and Android apps, SaaS, API integration and legacy modernisation.",
    "path": "/software-engineering",
-   "page": "Software engineering"
+   "page": "Bespoke software, web and mobile development"
   },
   {
    "kind": "faq",
@@ -1768,154 +1789,154 @@
    "title": "can you build a chatbot",
    "text": "Usually what is wanted is not a chatbot in the 2017 sense but an assistant that answers from your own documents, records and policies, respects who is allowed to see what, and cites the passage it answered from. That is retrieval work rather than conversation design, and it is what this page describes. Where the need genuinely is a scripted flow over a handful of known questions, a simpler tool is cheaper and we will say so rather than build a model into it.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "faq",
    "title": "ai chatbot for our website",
    "text": "Usually what is wanted is not a chatbot in the 2017 sense but an assistant that answers from your own documents, records and policies, respects who is allowed to see what, and cites the passage it answered from. That is retrieval work rather than conversation design, and it is what this page describes. Where the need genuinely is a scripted flow over a handful of known questions, a simpler tool is cheaper and we will say so rather than build a model into it.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "faq",
    "title": "customer service bot",
    "text": "Usually what is wanted is not a chatbot in the 2017 sense but an assistant that answers from your own documents, records and policies, respects who is allowed to see what, and cites the passage it answered from. That is retrieval work rather than conversation design, and it is what this page describes. Where the need genuinely is a scripted flow over a handful of known questions, a simpler tool is cheaper and we will say so rather than build a model into it.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "faq",
    "title": "build an ai assistant like you",
    "text": "Usually what is wanted is not a chatbot in the 2017 sense but an assistant that answers from your own documents, records and policies, respects who is allowed to see what, and cites the passage it answered from. That is retrieval work rather than conversation design, and it is what this page describes. Where the need genuinely is a scripted flow over a handful of known questions, a simpler tool is cheaper and we will say so rather than build a model into it.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "faq",
    "title": "what is rag",
    "text": "Retrieval-augmented generation means the model answers from passages retrieved out of your own content at the time of the question, rather than from what it absorbed in training. It is the right approach when answers must reflect current, organisation-specific material and must be checkable against a source, which covers most enterprise knowledge use cases.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "faq",
    "title": "retrieval augmented generation",
    "text": "Retrieval-augmented generation means the model answers from passages retrieved out of your own content at the time of the question, rather than from what it absorbed in training. It is the right approach when answers must reflect current, organisation-specific material and must be checkable against a source, which covers most enterprise knowledge use cases.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "faq",
    "title": "ai that answers from our documents",
    "text": "Retrieval-augmented generation means the model answers from passages retrieved out of your own content at the time of the question, rather than from what it absorbed in training. It is the right approach when answers must reflect current, organisation-specific material and must be checkable against a source, which covers most enterprise knowledge use cases.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "faq",
    "title": "chat with our documents",
    "text": "Retrieval-augmented generation means the model answers from passages retrieved out of your own content at the time of the question, rather than from what it absorbed in training. It is the right approach when answers must reflect current, organisation-specific material and must be checkable against a source, which covers most enterprise knowledge use cases.",
    "path": "/ai-and-automation/llm-integration-rag",
-   "page": "LLM Integration & RAG"
+   "page": "AI integration into existing products"
   },
   {
    "kind": "faq",
    "title": "what is a multi agent system",
-   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "text": "AI agents and assistants for bounded business tasks, with appropriate oversight, including AI integration into existing business applications.",
    "path": "/ai-and-automation/agentic-ai-multi-agent",
-   "page": "AI Agents & Multi-Agent Systems"
+   "page": "AI agents for business applications"
   },
   {
    "kind": "faq",
    "title": "multiple ai agents working together",
-   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "text": "AI agents and assistants for bounded business tasks, with appropriate oversight, including AI integration into existing business applications.",
    "path": "/ai-and-automation/agentic-ai-multi-agent",
-   "page": "AI Agents & Multi-Agent Systems"
+   "page": "AI agents for business applications"
   },
   {
    "kind": "faq",
    "title": "explain multi agent ai",
-   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "text": "AI agents and assistants for bounded business tasks, with appropriate oversight, including AI integration into existing business applications.",
    "path": "/ai-and-automation/agentic-ai-multi-agent",
-   "page": "AI Agents & Multi-Agent Systems"
+   "page": "AI agents for business applications"
   },
   {
    "kind": "faq",
    "title": "how do you keep ai agents safe",
-   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "text": "AI agents and assistants for bounded business tasks, with appropriate oversight, including AI integration into existing business applications.",
    "path": "/ai-and-automation/agentic-ai-multi-agent",
-   "page": "AI Agents & Multi-Agent Systems"
+   "page": "AI agents for business applications"
   },
   {
    "kind": "faq",
    "title": "stop ai doing something wrong",
-   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "text": "AI agents and assistants for bounded business tasks, with appropriate oversight, including AI integration into existing business applications.",
    "path": "/ai-and-automation/agentic-ai-multi-agent",
-   "page": "AI Agents & Multi-Agent Systems"
+   "page": "AI agents for business applications"
   },
   {
    "kind": "faq",
    "title": "ai guardrails",
-   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "text": "AI agents and assistants for bounded business tasks, with appropriate oversight, including AI integration into existing business applications.",
    "path": "/ai-and-automation/agentic-ai-multi-agent",
-   "page": "AI Agents & Multi-Agent Systems"
+   "page": "AI agents for business applications"
   },
   {
    "kind": "faq",
    "title": "how do you control an ai agent",
-   "text": "We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.",
+   "text": "AI agents and assistants for bounded business tasks, with appropriate oversight, including AI integration into existing business applications.",
    "path": "/ai-and-automation/agentic-ai-multi-agent",
-   "page": "AI Agents & Multi-Agent Systems"
+   "page": "AI agents for business applications"
   },
   {
    "kind": "faq",
    "title": "what can we automate",
-   "text": "Connect your systems so your team can see what needs attention and act with the right information. We build workflows that use AI where it helps and keep important decisions with your team.",
+   "text": "AI-powered business process automation, intelligent document processing, intake, triage and approvals, with important decisions kept with your team.",
    "path": "/ai-and-automation/workflow-automation",
-   "page": "Workflow Automation"
+   "page": "Workflow automation and document processing"
   },
   {
    "kind": "faq",
    "title": "which processes should we automate",
-   "text": "Connect your systems so your team can see what needs attention and act with the right information. We build workflows that use AI where it helps and keep important decisions with your team.",
+   "text": "AI-powered business process automation, intelligent document processing, intake, triage and approvals, with important decisions kept with your team.",
    "path": "/ai-and-automation/workflow-automation",
-   "page": "Workflow Automation"
+   "page": "Workflow automation and document processing"
   },
   {
    "kind": "faq",
    "title": "automation ideas for our business",
-   "text": "Connect your systems so your team can see what needs attention and act with the right information. We build workflows that use AI where it helps and keep important decisions with your team.",
+   "text": "AI-powered business process automation, intelligent document processing, intake, triage and approvals, with important decisions kept with your team.",
    "path": "/ai-and-automation/workflow-automation",
-   "page": "Workflow Automation"
+   "page": "Workflow automation and document processing"
   },
   {
    "kind": "faq",
    "title": "what tasks can be automated",
-   "text": "Connect your systems so your team can see what needs attention and act with the right information. We build workflows that use AI where it helps and keep important decisions with your team.",
+   "text": "AI-powered business process automation, intelligent document processing, intake, triage and approvals, with important decisions kept with your team.",
    "path": "/ai-and-automation/workflow-automation",
-   "page": "Workflow Automation"
+   "page": "Workflow automation and document processing"
   },
   {
    "kind": "faq",
    "title": "do we need ai for automation",
-   "text": "Connect your systems so your team can see what needs attention and act with the right information. We build workflows that use AI where it helps and keep important decisions with your team.",
+   "text": "AI-powered business process automation, intelligent document processing, intake, triage and approvals, with important decisions kept with your team.",
    "path": "/ai-and-automation/workflow-automation",
-   "page": "Workflow Automation"
+   "page": "Workflow automation and document processing"
   },
   {
    "kind": "faq",
    "title": "automation without ai",
-   "text": "Connect your systems so your team can see what needs attention and act with the right information. We build workflows that use AI where it helps and keep important decisions with your team.",
+   "text": "AI-powered business process automation, intelligent document processing, intake, triage and approvals, with important decisions kept with your team.",
    "path": "/ai-and-automation/workflow-automation",
-   "page": "Workflow Automation"
+   "page": "Workflow automation and document processing"
   },
   {
    "kind": "faq",
    "title": "is ai necessary to automate",
-   "text": "Connect your systems so your team can see what needs attention and act with the right information. We build workflows that use AI where it helps and keep important decisions with your team.",
+   "text": "AI-powered business process automation, intelligent document processing, intake, triage and approvals, with important decisions kept with your team.",
    "path": "/ai-and-automation/workflow-automation",
-   "page": "Workflow Automation"
+   "page": "Workflow automation and document processing"
   },
   {
    "kind": "faq",
@@ -1983,23 +2004,23 @@
   {
    "kind": "faq",
    "title": "how do we start with ai",
-   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "text": "AI-powered automation, intelligent document processing and controlled AI agents, connected to the systems you already use.",
    "path": "/ai-and-automation",
-   "page": "AI & Automation"
+   "page": "AI automation, agents and document processing"
   },
   {
    "kind": "faq",
    "title": "first step for an ai project",
-   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "text": "AI-powered automation, intelligent document processing and controlled AI agents, connected to the systems you already use.",
    "path": "/ai-and-automation",
-   "page": "AI & Automation"
+   "page": "AI automation, agents and document processing"
   },
   {
    "kind": "faq",
    "title": "ai discovery workshop",
-   "text": "We build AI agents and automate recurring work, connected to the systems you already use.",
+   "text": "AI-powered automation, intelligent document processing and controlled AI agents, connected to the systems you already use.",
    "path": "/ai-and-automation",
-   "page": "AI & Automation"
+   "page": "AI automation, agents and document processing"
   },
   {
    "kind": "faq",
@@ -2319,28 +2340,28 @@
   {
    "kind": "faq",
    "title": "show me your work",
-   "text": "Live systems are demonstrated privately to protect operational data. Request a private demo of workflow automation, AI agents, web platforms, or internal tools.",
+   "text": "Live systems are demonstrated privately to protect operational data. Request a private demo when an approved demonstration is available.",
    "path": "/our-work",
    "page": "Our work"
   },
   {
    "kind": "faq",
    "title": "portfolio",
-   "text": "Live systems are demonstrated privately to protect operational data. Request a private demo of workflow automation, AI agents, web platforms, or internal tools.",
+   "text": "Live systems are demonstrated privately to protect operational data. Request a private demo when an approved demonstration is available.",
    "path": "/our-work",
    "page": "Our work"
   },
   {
    "kind": "faq",
    "title": "examples of projects",
-   "text": "Live systems are demonstrated privately to protect operational data. Request a private demo of workflow automation, AI agents, web platforms, or internal tools.",
+   "text": "Live systems are demonstrated privately to protect operational data. Request a private demo when an approved demonstration is available.",
    "path": "/our-work",
    "page": "Our work"
   },
   {
    "kind": "faq",
    "title": "private demo",
-   "text": "Live systems are demonstrated privately to protect operational data. Request a private demo of workflow automation, AI agents, web platforms, or internal tools.",
+   "text": "Live systems are demonstrated privately to protect operational data. Request a private demo when an approved demonstration is available.",
    "path": "/our-work",
    "page": "Our work"
   }

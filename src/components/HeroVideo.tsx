@@ -40,8 +40,8 @@ import { useEffect, useRef, useState } from 'react';
  * not change. The defaults are the contract; adding a caller must not move it.
  */
 export function HeroVideo({
-  src = '/video/arvr-hero.mp4',
-  poster = '/video/arvr-hero-poster.webp',
+  src = '/video/ai-hero.mp4',
+  poster = '/video/ai-hero-poster.webp',
   width = 720,
   height = 720,
   /** `wide` switches the square slot to 16:9 for landscape footage. */

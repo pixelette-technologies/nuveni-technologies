@@ -12,9 +12,9 @@ const talk = analyticsAttrs(ANALYTICS_EVENTS.BOOK_CONVERSATION_CTA, {
 });
 
 export const metadata = pageMetadata({
-  title: 'AI Agents & Multi-Agent Systems',
+  title: 'AI agents for business applications',
   description:
-    'We build agents that investigate issues across your systems, show what they found and hand decisions to the right person. Agentic AI is used where the next step depends on what is found. Approved records only, a person decides, and the agent makes no change until then.',
+    'AI agents and assistants for bounded business tasks, with appropriate oversight, including AI integration into existing business applications.',
   path: '/ai-and-automation/agentic-ai-multi-agent',
 });
 
@@ -47,9 +47,9 @@ export default function AiAgentsPage() {
             AI agents that follow the <span className="ax-em">evidence</span>
           </h1>
           <p className="lead">
-            Bounded, controlled agents with clear access limits, human approval checkpoints, and
-            action logging. We build agents that investigate issues across your systems, show what
-            they found and hand decisions to the right person.
+            AI agents and assistants for bounded business tasks, with appropriate oversight. We
+            also integrate AI into existing business applications, and keep important decisions
+            with your team.
           </p>
           <div className="offer-panel__pixels">
             <HeroPixels compact />
@@ -101,20 +101,6 @@ export default function AiAgentsPage() {
                 Where should AI agents actually work?
               </FLink>
             </p>
-          </div>
-          <div>
-            <h2 className="h2" id="agent-demo-heading">
-              Want to see a working agent?
-            </h2>
-            <p className="body">
-              Tell us what your team needs to investigate. We’ll show you a relevant example in a
-              private session.
-            </p>
-            <div className="btn-row">
-              <Cta href="/our-work" analytics={talk}>
-                Request a private demo
-              </Cta>
-            </div>
           </div>
         </div>
       </section>

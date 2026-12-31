@@ -7,26 +7,26 @@ import './about.css';
 export const metadata = pageMetadata({
   title: 'About',
   description:
-    'Nuveni Technologies is a UK software engineering and automation company built to solve real operational problems.',
+    'Nuveni Technologies is a UK-led technology solutions company combining strategic business expertise with software engineering, AI and automation.',
   path: '/about',
 });
 
 const sections = [
   {
     title: 'Who we are',
-    body: 'A UK-based software engineering and automation company built to solve real operational problems without consultancy bloat or unvetted freelancers.',
+    body: 'Nuveni Technologies is a UK-led technology solutions company combining strategic business expertise with software engineering, AI and automation. We help organisations identify worthwhile technology opportunities and deliver dependable solutions that support their objectives.',
   },
   {
-    title: 'How we are structured',
-    body: 'UK-led commercial and programme oversight, backed by specialist engineering, QA, and security capability scaled to each project.',
+    title: 'How we work',
+    body: 'Accountable leadership and appropriate specialist engineering, quality and security capability scaled to each project. We combine business understanding and technical implementation.',
   },
   {
     title: 'Our standards',
-    body: 'Agreed scope and ownership upfront, human-in-the-loop controls on sensitive automation, regional data residency options, and documented handover.',
+    body: 'Clear scope, appropriate human oversight, secure delivery and documented handover.',
   },
   {
     title: 'Where we work',
-    body: 'Supporting SMEs and founders across the UK, Middle East, and US.',
+    body: 'UK-led, supporting organisations wherever project scope and delivery arrangements are appropriate.',
   },
 ] as const;
 

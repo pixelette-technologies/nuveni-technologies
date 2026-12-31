@@ -2,6 +2,8 @@
 import { Mail } from '@/components/Icons';
 import { Eyebrow, Faqs, JsonLd, Section, SectionHead } from '@/components/ui';
 import { contactEmail, pressEmail } from '@/content/company';
+import { DEMO_PURPOSE } from '@/content/enquiry-questions';
+import { PIX_T_ASK_LABEL } from '@/lib/pix/branding';
 import { breadcrumbSchema, contactPageSchema, faqSchema } from '@/lib/schema';
 import { pageMetadata } from '@/lib/seo';
 
@@ -18,7 +20,7 @@ import { ContactForm } from './ContactForm';
 export const metadata = pageMetadata({
   title: 'Discuss a project',
   description:
-    'Tell us what you want to build, automate, or improve. One of us replies within 1 business day.',
+    'Tell us what you want to build, automate, or improve. We will reply using the work email you provide.',
   path: '/contact',
 });
 
@@ -77,7 +79,14 @@ const faqs = [
   },
 ];
 
-export default function ContactPage() {
+export default async function ContactPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ purpose?: string }>;
+}) {
+  const { purpose } = await searchParams;
+  const defaultObjective = purpose === 'demo' ? DEMO_PURPOSE : '';
+
   return (
     <>
       <JsonLd data={contactPageSchema()} />
@@ -96,8 +105,8 @@ export default function ContactPage() {
             Discuss a project
           </h1>
           <p className="lead" style={{ marginTop: 24 }}>
-            Tell us what you want to build, automate, or improve. One of us replies within 1
-            business day.
+            Tell us what you want to build, automate, or improve. We will reply using the work
+            email you provide.
           </p>
         </div>
       </div>
@@ -127,7 +136,7 @@ export default function ContactPage() {
                   <a href={`mailto:${contactEmail}`}>{contactEmail}</a>
                 </b>
                 <p className="small" style={{ marginTop: 8 }}>
-                  We reply within 1 business day. Quick questions can go to Ask Pix T on this site.
+                  Quick questions can go to {PIX_T_ASK_LABEL} on this site.
                 </p>
               </div>
             </div>
@@ -137,7 +146,7 @@ export default function ContactPage() {
           <div className="card" style={{ padding: 36 }}>
             <h3 className="h3">Let&rsquo;s get started</h3>
             <div style={{ marginTop: 28 }}>
-              <ContactForm contactEmail={contactEmail} />
+              <ContactForm contactEmail={contactEmail} defaultObjective={defaultObjective} />
             </div>
           </div>
         </div>

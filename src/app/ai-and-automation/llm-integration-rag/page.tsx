@@ -5,9 +5,9 @@ import { breadcrumbSchema, faqSchema, serviceSchema } from '@/lib/schema';
 import { pageMetadata } from '@/lib/seo';
 
 export const metadata = pageMetadata({
-  title: 'LLM Integration & RAG',
+  title: 'AI integration into existing products',
   description:
-    'Add model intelligence to existing products with retrieval, permissions and grounded context, rather than a chat box bolted to the side.',
+    'Add AI to existing products with retrieval, permissions and grounded answers a reader can check, rather than a chat box bolted to the side.',
   path: '/ai-and-automation/llm-integration-rag',
 });
 
@@ -25,8 +25,8 @@ const capabilities = [
     body: 'Output tied to the source passages it came from, so a reader can check it. Ungrounded fluency is the single most expensive failure mode in this category.',
   },
   {
-    title: 'Context and prompt engineering',
-    body: 'What goes into the window, in what order, at what cost, with the assembly written as code that can be tested rather than a string somebody edits in production.',
+    title: 'Grounded answers a reader can check',
+    body: 'Answers tied to the documents and records the product is allowed to use, so a reader can see where the answer came from and when the available material does not cover the question.',
   },
   {
     title: 'Model selection, routing and fallback',

@@ -17,7 +17,12 @@
  * prose, never Pix, PixT, Pix-T, Pixie, Pix AI, Nuveni AI or Nuveni
  * Assistant. Internal identifiers may differ; anything a visitor reads comes
  * from here.
+ *
+ * The displayed name stays configurable. Change PIX_T_NAME here and the
+ * widget, contact page, and knowledge-base source copy that import it all
+ * follow. Ask Pix T remains the public label until brand and rights approval.
  */
 
 export const PIX_T_NAME = 'Pix T';
 export const PIX_T_DESCRIPTOR = 'AI assistant';
+export const PIX_T_ASK_LABEL = `Ask ${PIX_T_NAME}`;

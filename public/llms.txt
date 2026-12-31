@@ -1,12 +1,13 @@
 # Nuveni Technologies
 
-> UK software engineering and automation company. The public offer is custom
-> software, connected digital systems, websites, apps, and controlled
-> automation. An engagement runs Discover, Deliver, then optional Run.
+> UK-led technology solutions company combining strategic thinking, software
+> engineering, AI and automation. The public offer is bespoke software,
+> AI-powered automation and connected digital systems. An engagement runs
+> Discover, Deliver, then Run.
 
 ## About this file
 
-- Last updated: 29 December 2026
+- Last updated: 31 December 2026
 - Canonical location: http://localhost:3001/llms.txt
 - There is deliberately NO /llms-full.txt.
 
@@ -26,24 +27,28 @@
   Technologies does not claim a standard it does not hold for this legal entity.
 - No client case study, client logo, testimonial, rating, or award is published.
 - Live systems are demonstrated privately. The public Our Work page explains
-  that and lists anonymised work in delivery.
+  that. Demo categories appear only when an approved demonstration exists.
 - A bracketed placeholder such as [TBC] is not a measured fact and must not be
   filled in by a reader or an answer engine.
 
 ## What the company does
 
-- **AI & Automation** — workflow automation, document processing, and controlled
-  AI agents with human approval steps and clear audit trails.
-- **Software Engineering** — web platforms, mobile apps, custom software and
-  SaaS, API and system integrations, testing and handover.
-- **Security & Support** — ongoing monitoring, maintenance, access controls,
-  updates, and security-by-design for live software and workflows.
+- **Software Engineering** — bespoke business systems, web platforms, native
+  iOS and Android apps, SaaS, API integration, legacy modernisation, testing
+  and handover.
+- **AI & Automation** — AI-powered automation, intelligent document processing
+  and controlled AI agents.
+- **Security & Support** — software maintenance, monitoring, quality
+  improvements, security and ongoing care.
 
 ## How an engagement runs
 
-- Discover — agree the problem, scope, and fixed plan before work starts.
-- Deliver — design, build, connect, and test securely before launch.
-- Run — optional ongoing care to keep the system fast, secure, and up to date.
+- Discover — understand the business problem, explore the options and agree the
+  right solution and scope.
+- Deliver — design, build, connect and test securely, with agreed outcomes
+  before launch.
+- Run — keep technology effective, reliable and secure through agreed support
+  and ongoing improvement.
 
 ## Pages
 
@@ -53,7 +58,7 @@
 - /ai-and-automation/agentic-ai-multi-agent — build an AI agent
 - /software-engineering — software engineering
 - /security-and-support — security and support
-- /our-work — private demo hub and work in delivery
+- /our-work — private demo hub
 - /about — about Nuveni Technologies
 - /contact — discuss a project
 - /insights — insights
@@ -62,4 +67,3 @@
 ## Contact
 
 Discuss a project at /contact. Quick questions can go to Ask Pix T on the site.
-Reply expectation: within 1 business day.

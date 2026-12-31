@@ -157,7 +157,7 @@ export default function SupportPage() {
                   </li>
                   <li>
                     <h3 className="h4">Data protection and hosting</h3>
-                    <p>Data protection and regional hosting options in the UK, Middle East, and US as required.</p>
+                    <p>Suitable hosting and access options are offered only where they can be supported.</p>
                   </li>
                   <li>
                     <h3 className="h4">Human approval</h3>
