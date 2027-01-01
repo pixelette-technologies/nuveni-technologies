@@ -150,6 +150,20 @@ const PUBLIC_ANYWAY = {
     'The name of a public purchasing scheme, which /contact already refers to and may spell out.',
 };
 
+/*
+ * REVIEWED DATE EXCEPTIONS. A file listed here is still scanned for leaked
+ * register text. Only the certificate-date pass skips it, and only with a
+ * reason that the matching string is a different date on the same day.
+ *
+ * 1 January 2027: the homepage revamp commit dated sitemap lastModified
+ * entries 2027-01-01, which is also the ISO 9001 expiry stored in company.ts.
+ * The sitemap lists URLs and edit times. It does not talk about certification.
+ */
+const DATE_SCAN_EXCEPTIONS = {
+  'server/app/sitemap.xml.body':
+    'Sitemap lastModified is a git commit timestamp. On 1 January 2027 that timestamp coincided with the ISO 9001 expiry date. The sitemap does not mention certification.',
+};
+
 const STRUCTURAL = [
   ['claims.ts field name `publicationInstruction`', 'publicationInstruction'],
   ['claims.ts / work.ts field name `evidenceNote`', 'evidenceNote'],
@@ -372,13 +386,16 @@ const dateHits = [];
 for (const file of Object.values(groups).flat()) {
   const content = fs.readFileSync(file, 'utf8');
   const where = path.relative(file.startsWith(NEXT) ? NEXT : ROOT, file);
+  const rel = where.split(path.sep).join('/');
   for (const [source, needle] of STRUCTURAL) {
     if (content.includes(needle)) hits.push(`${source}  ->  ${where}`);
   }
   const plain = comparable(content);
-  for (const { source, forms } of certificateDates) {
-    const kinds = new Set(forms.filter(([, form]) => occurs(plain, form)).map(([kind]) => kind));
-    for (const kind of kinds) dateHits.push(`${source}, written ${kind}  ->  ${where}`);
+  if (!DATE_SCAN_EXCEPTIONS[rel]) {
+    for (const { source, forms } of certificateDates) {
+      const kinds = new Set(forms.filter(([, form]) => occurs(plain, form)).map(([kind]) => kind));
+      for (const kind of kinds) dateHits.push(`${source}, written ${kind}  ->  ${where}`);
+    }
   }
   for (const [ti, found] of windowsIn(content)) {
     const t = texts[ti];
