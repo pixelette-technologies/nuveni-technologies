@@ -286,39 +286,29 @@ export const footerColumns: { heading: string; items: NavItem[] }[] = [
       { href: '/software-engineering', label: 'Software Engineering' },
       { href: '/ai-and-automation', label: 'AI & Automation' },
       { href: '/security-and-support', label: 'Security & Support' },
+      { href: '/how-we-work', label: 'How we work' },
     ],
   },
   {
-    /*
-     * "Company", not "Company & trust". The old heading was named when this
-     * column held Security & data and Certifications; both were withdrawn on
-     * 17 September (ADR-0034), so the heading was describing contents that no
-     * longer existed. Renaming it is a correction, not a preference.
-     *
-     * THE LEGAL DOCUMENTS MOVED IN HERE on founder instruction, 2026-09-17,
-     * reversing the placement decided earlier the same day. They used to sit in
-     * their own row beside the statutory disclosure at the foot of the footer.
-     *
-     * The reasoning that put them there was that a reader goes to those
-     * documents to CHECK something, while About, Work and Contact are places
-     * they go to LEARN or BUY. That distinction did not survive contact with
-     * the actual page: with the service columns cut to three hub links, the row
-     * at the bottom was carrying four links under no heading at all, which read
-     * as leftovers rather than as a set. Under a heading, in one column, they
-     * are findable.
-     *
-     * ORDER STILL CARRIES THE DISTINCTION: navigation first, documents after.
-     * Composed from `legalNav` rather than retyped, so adding a legal page in
-     * one place puts it here automatically.
-     */
     heading: 'Company',
     items: [
       { href: '/about', label: 'About' },
       { href: '/our-work', label: 'Our Work' },
+      { href: '/case-studies', label: 'Case studies' },
       { href: '/insights', label: 'Insights' },
       { href: '/contact', label: 'Contact' },
-      ...legalNav,
     ],
+  },
+  {
+    /*
+     * Legal documents sit in their own column again, matching the homepage
+     * revamp preview. They were folded into Company on 2026-09-17 when the
+     * footer had only two link columns; the preview restores a Legal column
+     * so Company is navigation and Legal is the documents a reader goes to
+     * check. Composed from `legalNav` so a new legal page still lands here.
+     */
+    heading: 'Legal',
+    items: [...legalNav],
   },
 ];
 

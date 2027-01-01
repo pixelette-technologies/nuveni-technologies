@@ -978,6 +978,10 @@ export const caseStudies: CaseStudy[] = [
      * AIA IS THE PRODUCT. DiverSCInnova IS THE CLIENT ORGANISATION, and it is
      * still gated — see `gatedNames` below and ADR-0036.
      *
+     * The homepage revamp preview includes AIA as the fourth selected-work
+     * card. The handoff had kept it off the homepage; the preview supersedes
+     * that placement.
+     *
      * When this study was confirmed on 2026-09-17, `detail.built` read "AIA, a
      * gamified cognitive mapping tool FOR DiverSCInnova". That is published page
      * copy, so confirming the study as it stood would have named a second
@@ -1637,16 +1641,12 @@ export function publishedDetail(cs: CaseStudy): CaseStudyDetail | undefined {
 }
 
 /**
- * The three selected-work case studies for the homepage.
+ * The selected-work case studies for the homepage.
  *
- * The handoff's order was 2Connect, Fusio Wallet, Ayni Gold. Founder instruction
- * 2026-09-22 replaced the third with BlockGuard: "Home page case study Ayni gold
- * with blockguard". Ayni Gold is not withdrawn - it keeps its own case study and
- * its card on /case-studies - it simply no longer leads the homepage.
- *
- * AIA is deliberately not here. The handoff keeps it "as a strong fourth proof
- * point rather than a homepage lead", so it appears on /case-studies with the
- * rest and nowhere on the homepage.
+ * The approved homepage revamp preview (`design/homepage-revamp-preview`)
+ * shows four studies in this order: 2Connect, Fusio Wallet, Ayni Gold and AIA.
+ * BlockGuard stays on /case-studies. The earlier homepage set of 2Connect,
+ * Fusio and BlockGuard is superseded by that preview.
  *
  * The order lives in one place rather than as a rank on each entry, because
  * two ranks that disagree is a defect and one list cannot disagree with
@@ -1654,7 +1654,12 @@ export function publishedDetail(cs: CaseStudy): CaseStudyDetail | undefined {
  * a hardcoded slug that no longer matches anything renders an empty section
  * rather than an error.
  */
-const HOMEPAGE_SLUGS = ['2connect', 'fusio', 'blockguard'] as const;
+const HOMEPAGE_SLUGS = [
+  '2connect',
+  'fusio',
+  'ayni-gold',
+  'accessible-intelligence-assessment',
+] as const;
 
 export const homepageCaseStudies: CaseStudy[] = HOMEPAGE_SLUGS.map(slug => {
   const cs = getCaseStudy(slug);

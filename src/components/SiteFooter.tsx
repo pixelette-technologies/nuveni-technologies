@@ -3,6 +3,7 @@ import { Fragment } from 'react';
 
 import { BrandLogo } from '@/components/BrandLogo';
 import { PrivacyChoices } from '@/components/PrivacyChoices';
+import { ANALYTICS_EVENTS, ANALYTICS_SURFACES, analyticsAttrs } from '@/lib/analytics';
 import {
   ArrowUpRight,
   FacebookMark,
@@ -213,11 +214,26 @@ export function SiteFooter() {
   const columns = footerColumns.filter(col => col.items.length > 0);
 
   return (
-    <footer className="site-footer">
+    <footer className="site-footer" id="site-footer">
       <div className="wrap">
+        <div className="footer-lead">
+          <div>
+            <h2 id="contact-heading">Talk through your idea</h2>
+            <p>Tell us what you want to automate, build or improve.</p>
+          </div>
+          <Link
+            className="btn"
+            href="/contact"
+            {...analyticsAttrs(ANALYTICS_EVENTS.BOOK_CONVERSATION_CTA, {
+              surface: ANALYTICS_SURFACES.HOMEPAGE_CLOSE,
+            })}
+          >
+            Discuss a project
+          </Link>
+        </div>
         <div className="site-footer__grid">
           <div className="site-footer__brand">
-            <BrandLogo variant="white" height={38} className="site-footer__logo" />
+            <BrandLogo variant="white" height={44} className="site-footer__logo" />
             {company.description ? <p>{company.description}</p> : null}
             {badges.length > 0 ? (
               <div className="pill-row" style={{ marginTop: 20 }}>
@@ -284,7 +300,7 @@ export function SiteFooter() {
             </ul>
           </div>
 
-          {/* A column with no links would render its mono heading over nothing,
+          {/* A column with no links would render its heading over nothing,
               so an emptied column drops out entirely rather than leaving a
               label in the grid. */}
           {columns.map(col => (
@@ -427,14 +443,9 @@ export function SiteFooter() {
             <span>Registered office {company.addressLine}</span>
             {company.vat ? <span>VAT {company.vat}</span> : null}
           </p>
-          {/* The legal-document links used to sit here, beside the statutory
-              disclosure. They moved into the Company column on 2026-09-17
-              (founder instruction) and are composed there from the same
-              `legalNav` constant — so they are NOT rendered twice, and this
-              block is gone rather than hidden.
-
-              What is left in this row is the statutory disclosure alone, which
-              now has the full width instead of sharing it. */}
+          {/* The legal-document links sit in the Legal column, composed from
+              `legalNav`, so they are not rendered twice. This row is the
+              statutory disclosure alone. */}
         </div>
       </div>
     </footer>

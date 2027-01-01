@@ -1,10 +1,16 @@
 import Link from 'next/link';
 
 import { ConnectedPathway } from '@/components/ConnectedPathway';
-import { HeroPixels } from '@/components/HeroPixels/HeroPixels';
-import { Cta, FLink, JsonLd, Section } from '@/components/ui';
+import { HomeMethod } from '@/components/HomeMethod';
+import { HomeWorkStack } from '@/components/HomeWorkStack';
+import { JsonLd } from '@/components/ui';
 import { SITE_URL } from '@/content/company';
 import { publishedInsights } from '@/content/insights';
+import {
+  displayCardCta,
+  displayKicker,
+  homepageCaseStudies,
+} from '@/content/work';
 import {
   ANALYTICS_EVENTS,
   ANALYTICS_SURFACES,
@@ -100,165 +106,152 @@ export default function HomePage() {
       <link rel="canonical" href={`${SITE_URL}/`} />
       <JsonLd data={homepageServiceSchema()} />
 
-      <section className="hero-offer" aria-labelledby="home-hero-title">
-        <div className="hero-offer__layout">
-          <div className="hero-offer__copy">
-            <h1 className="h1" id="home-hero-title">
-              <span className="hero-offer__line">Technology built for real operations.</span>{' '}
-              <span className="hero-offer__line">Software engineered to last.</span>
+      <section className="hero" aria-labelledby="home-hero-title">
+        <div className="hero__layout">
+          <div className="hero__copy">
+            <h1 id="home-hero-title">
+              <span>Technology built for real operations.</span>
+              <span>Software engineered to last.</span>
             </h1>
             <p className="lead">
               Bespoke software, AI-powered automation and connected digital systems that help
               businesses operate more efficiently, grow and serve their customers better.
             </p>
             <div className="btn-row">
-              <Cta
+              <Link
+                className="btn"
                 href="/contact"
-                analytics={analyticsAttrs(ANALYTICS_EVENTS.HERO_PRIMARY_CTA, {
+                {...analyticsAttrs(ANALYTICS_EVENTS.HERO_PRIMARY_CTA, {
                   route: BUYER_ROUTES.AI_AUTOMATION,
                   surface: ANALYTICS_SURFACES.HOMEPAGE_HERO,
                 })}
               >
                 Discuss a project
-              </Cta>
-              <Cta
+              </Link>
+              <a
+                className="btn2"
                 href="#core-offer"
-                variant="secondary"
-                analytics={analyticsAttrs(ANALYTICS_EVENTS.HERO_SECONDARY_CTA, {
+                {...analyticsAttrs(ANALYTICS_EVENTS.HERO_SECONDARY_CTA, {
                   surface: ANALYTICS_SURFACES.HOMEPAGE_HERO,
                   detail: 'core-offer',
                 })}
               >
                 Explore our services
-              </Cta>
+              </a>
             </div>
           </div>
           <ConnectedPathway />
         </div>
       </section>
 
-      <Section id="core-offer" labelledBy="core-offer-heading">
-        <h2 className="h2" id="core-offer-heading">
-          Three ways we help
-        </h2>
-        <div className="offer-panels">
-          {offers.map(offer => (
-            <article className="offer-panel" key={offer.title}>
-              {offer.title === 'AI & Automation' ? <HeroPixels compact /> : null}
-              <h3>{offer.title}</h3>
-              <p>{offer.body}</p>
-              {offer.sublinks.length > 0 ? (
-                <ul className="offer-panel__subs">
-                  {offer.sublinks.map(item => (
-                    <li key={item.href}>
-                      <FLink href={item.href}>{item.label}</FLink>
-                    </li>
-                  ))}
-                </ul>
-              ) : null}
-              <p className="offer-panel__link">
-                <FLink
+      <section className="sec offers" id="core-offer" aria-labelledby="core-offer-heading">
+        <div className="wrap">
+          <h2 id="core-offer-heading">Three ways we help</h2>
+          <div className="offer-list">
+            {offers.map(offer => (
+              <article className="offer" key={offer.title}>
+                <h3>{offer.title}</h3>
+                <div>
+                  <p>{offer.body}</p>
+                  {offer.sublinks.length > 0 ? (
+                    <ul className="subs">
+                      {offer.sublinks.map(item => (
+                        <li key={item.href}>
+                          <Link href={item.href}>{item.label}</Link>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : null}
+                </div>
+                <Link
+                  className="offer__go"
                   href={offer.href}
-                  analytics={analyticsAttrs(ANALYTICS_EVENTS.BUYER_TRIGGER_ROUTE, {
+                  {...analyticsAttrs(ANALYTICS_EVENTS.BUYER_TRIGGER_ROUTE, {
                     route: offer.route,
                     surface: ANALYTICS_SURFACES.HOMEPAGE_BUYER_TRIGGERS,
                   })}
                 >
                   {offer.link}
-                </FLink>
-              </p>
-            </article>
-          ))}
+                </Link>
+              </article>
+            ))}
+          </div>
         </div>
-      </Section>
+      </section>
 
-      <Section id="centre" labelledBy="centre-heading">
-        <h2 className="h2" id="centre-heading">
-          Your business, at the centre
-        </h2>
-        <p className="lead">
-          We start by understanding what you want to achieve, then bring together strategic thinking
-          and technical expertise to develop the right technology solution for your business.
-        </p>
-        <div className="offer-panels">
-          {centre.map(item => (
-            <article className="offer-panel" key={item.title}>
-              <h3>{item.title}</h3>
-              <p>{item.body}</p>
-              <p className="offer-panel__link">
-                <FLink href={item.href}>Read more</FLink>
-              </p>
-            </article>
-          ))}
+      <section className="sec centre" id="centre" aria-labelledby="centre-heading">
+        <div className="wrap">
+          <h2 id="centre-heading">Your business, at the centre</h2>
+          <p className="lead">
+            We start by understanding what you want to achieve, then bring together strategic
+            thinking and technical expertise to develop the right technology solution for your
+            business.
+          </p>
+          <div className="centre-grid">
+            {centre.map(item => (
+              <article key={item.title}>
+                <h3>{item.title}</h3>
+                <p>{item.body}</p>
+                <Link href={item.href}>Read more</Link>
+              </article>
+            ))}
+          </div>
         </div>
-      </Section>
+      </section>
 
-      <Section id="how-we-work" labelledBy="how-we-work-heading" className="home-method">
-        <h2 className="h2" id="how-we-work-heading">
-          Discover, Deliver, Run
-        </h2>
-        <ol className="method-line">
-          {stages.map(stage => (
-            <li key={stage.name}>
-              <h3>{stage.name}</h3>
-              <p>{stage.body}</p>
-              <p className="method-line__link">
-                <FLink href={stage.href}>{stage.link}</FLink>
-              </p>
-            </li>
-          ))}
-        </ol>
-      </Section>
+      <section className="sec work" id="selected-work" aria-labelledby="work-heading">
+        <div className="wrap work__intro">
+          <h2 id="work-heading">Selected work, and the engineering behind it</h2>
+          <p>Products and systems engineered across software, AI and connected platforms.</p>
+        </div>
+        <HomeWorkStack
+          studies={homepageCaseStudies.map(cs => ({
+            slug: cs.slug,
+            kicker: displayKicker(cs),
+            title: cs.title,
+            summary: cs.summary,
+            cta: displayCardCta(cs),
+            href: `/case-studies/${cs.slug}`,
+          }))}
+        />
+        <div className="wrap work__more">
+          <Link className="btn2" href="/case-studies">
+            View all case studies
+          </Link>
+        </div>
+      </section>
+
+      <section className="method" id="how-we-work" aria-labelledby="how-we-work-heading">
+        <HomeMethod stages={stages} />
+      </section>
 
       {publishedInsights.length > 0 ? (
-        <Section id="latest-insights" labelledBy="insights-heading">
-          <div className="home-insights__head">
-            <h2 className="h2" id="insights-heading">
-              Latest insights
-            </h2>
-            <FLink href="/insights">View all insights</FLink>
-          </div>
-          <div className="home-insights home-insights--grid">
-            {publishedInsights.slice(0, 2).map(item => (
-              <Link className="home-insights__card" href={`/blog/${item.slug}`} key={item.slug}>
-                {item.cover ? (
-                  <span className="home-insights__viz" aria-hidden>
+        <section className="sec" id="latest-insights" aria-labelledby="insights-heading">
+          <div className="wrap">
+            <div className="insights-head">
+              <h2 id="insights-heading">Latest insights</h2>
+              <Link href="/insights">View all insights</Link>
+            </div>
+            <div className="insight-grid">
+              {publishedInsights.slice(0, 2).map(item => (
+                <Link className="insight" href={`/blog/${item.slug}`} key={item.slug}>
+                  {item.cover ? (
+                    /* eslint-disable-next-line @next/next/no-img-element */
                     <img
                       alt=""
                       height={item.cover.height}
                       src={item.cover.src}
                       width={item.cover.width}
                     />
-                  </span>
-                ) : null}
-                <time dateTime={item.publishedOn}>{insightDate(item.publishedOn)}</time>
-                <h3 className="home-insights__feature-title">{item.title}</h3>
-              </Link>
-            ))}
+                  ) : null}
+                  <time dateTime={item.publishedOn}>{insightDate(item.publishedOn)}</time>
+                  <h3>{item.title}</h3>
+                </Link>
+              ))}
+            </div>
           </div>
-        </Section>
+        </section>
       ) : null}
-
-      <section className="home-close" aria-labelledby="contact-heading">
-        <div className="home-close__mark" aria-hidden />
-        <div className="wrap home-close__inner">
-          <div>
-            <h2 className="h2" id="contact-heading">
-              Talk through your idea
-            </h2>
-            <p>Tell us what you want to automate, build or improve.</p>
-          </div>
-          <Cta
-            href="/contact"
-            analytics={analyticsAttrs(ANALYTICS_EVENTS.BOOK_CONVERSATION_CTA, {
-              route: BUYER_ROUTES.AI_AUTOMATION,
-              surface: ANALYTICS_SURFACES.HOMEPAGE_CLOSE,
-            })}
-          >
-            Discuss a project
-          </Cta>
-        </div>
-      </section>
     </div>
   );
 }

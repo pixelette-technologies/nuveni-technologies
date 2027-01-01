@@ -19,10 +19,12 @@ export function BrandLogo({
   variant = 'colour',
   height = 36,
   className,
+  alt = company.name,
 }: {
   variant?: 'colour' | 'white';
   height?: number;
   className?: string;
+  alt?: string;
 }) {
   const width = Math.round((height * ARTWORK_WIDTH) / ARTWORK_HEIGHT);
 
@@ -30,11 +32,11 @@ export function BrandLogo({
     /* eslint-disable-next-line @next/next/no-img-element */
     <img
       src={variant === 'white' ? '/nuveni-technologies-white.svg' : '/nuveni-technologies.svg'}
-      alt={company.name}
+      alt={alt}
       width={width}
       height={height}
       className={className}
-      style={{ width, height, display: 'block' }}
+      style={{ width, height }}
     />
   );
 }

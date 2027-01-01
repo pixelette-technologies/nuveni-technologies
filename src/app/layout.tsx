@@ -20,6 +20,7 @@ import { organizationSchema, websiteSchema } from '@/lib/schema';
 import { HOMEPAGE_SEO } from '@/lib/seo';
 
 import './globals.css';
+import './home.css';
 import { SEARCH_VERIFICATION } from '@/content/launch';
 
 /**

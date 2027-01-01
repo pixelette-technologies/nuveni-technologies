@@ -1,6 +1,7 @@
 import Link from 'next/link';
 
 import { BrandLogo } from '@/components/BrandLogo';
+import { HeaderScroll } from '@/components/HeaderScroll';
 import { NavAutoClose } from '@/components/NavAutoClose';
 import NavCurrentLink from '@/components/NavCurrent';
 import { ArrowUpRight } from '@/components/Icons';
@@ -15,6 +16,10 @@ import { ANALYTICS_EVENTS, ANALYTICS_SURFACES, analyticsAttrs } from '@/lib/anal
  * Direct links only. The 2026-12-04 redesign removed the service dropdowns.
  * Specialist pages stay on their existing URLs and are linked from the hub
  * pages and the footer, not from this bar.
+ *
+ * Visual treatment follows the homepage revamp: paper bar at rest, dark pill
+ * after scroll. HeaderScroll is the only client island besides current-page
+ * marking and mobile-menu close.
  */
 
 function TopLink({ item, className }: { item: NavItem; className?: string }) {
@@ -36,10 +41,12 @@ function TopLink({ item, className }: { item: NavItem; className?: string }) {
 export function SiteHeader() {
   return (
     <header className="site-header">
+      <HeaderScroll />
       <NavAutoClose />
-      <div className="wrap site-header__inner">
+      <div className="site-header__bar">
         <Link href="/" className="brandmark" aria-label={`${company.name} home`}>
-          <BrandLogo height={36} />
+          <BrandLogo height={36} className="logo-light" />
+          <BrandLogo variant="white" height={36} className="logo-dark" alt="" />
         </Link>
 
         <nav className="nav" aria-label="Primary">
